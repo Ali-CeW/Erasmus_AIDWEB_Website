@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "index-en-390x1200",
+    "lang": "en",
+    "page": "index",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/",
+    "title": "AIDWEB",
+    "path": "/en/",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-en-390x1200",
+    "lang": "en",
+    "page": "about",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/about.html",
+    "title": "About - AIDWEB",
+    "path": "/en/about.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-en-390x1200",
+    "lang": "en",
+    "page": "design",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/en/design.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-en-390x1200",
+    "lang": "en",
+    "page": "content",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/en/content.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-en-390x1200",
+    "lang": "en",
+    "page": "visual",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/en/visual.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-en-390x1200",
+    "lang": "en",
+    "page": "code",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/en/code.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-en-390x1200",
+    "lang": "en",
+    "page": "automation",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/en/automation.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-en-390x1200",
+    "lang": "en",
+    "page": "marketing",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/en/marketing.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-en-390x1200",
+    "lang": "en",
+    "page": "aioner",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/en/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/en/aioner.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-tr-390x1200",
+    "lang": "tr",
+    "page": "index",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/",
+    "title": "AIDWEB",
+    "path": "/tr/",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-tr-390x1200",
+    "lang": "tr",
+    "page": "about",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/about.html",
+    "title": "About - AIDWEB",
+    "path": "/tr/about.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-tr-390x1200",
+    "lang": "tr",
+    "page": "design",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/tr/design.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-tr-390x1200",
+    "lang": "tr",
+    "page": "content",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/tr/content.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-tr-390x1200",
+    "lang": "tr",
+    "page": "visual",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/tr/visual.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-tr-390x1200",
+    "lang": "tr",
+    "page": "code",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/tr/code.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-tr-390x1200",
+    "lang": "tr",
+    "page": "automation",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/tr/automation.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-tr-390x1200",
+    "lang": "tr",
+    "page": "marketing",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/tr/marketing.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-tr-390x1200",
+    "lang": "tr",
+    "page": "aioner",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/tr/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/tr/aioner.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-nl-390x1200",
+    "lang": "nl",
+    "page": "index",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/",
+    "title": "AIDWEB",
+    "path": "/nl/",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-nl-390x1200",
+    "lang": "nl",
+    "page": "about",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/about.html",
+    "title": "About - AIDWEB",
+    "path": "/nl/about.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-nl-390x1200",
+    "lang": "nl",
+    "page": "design",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/nl/design.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-nl-390x1200",
+    "lang": "nl",
+    "page": "content",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/nl/content.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-nl-390x1200",
+    "lang": "nl",
+    "page": "visual",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/nl/visual.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-nl-390x1200",
+    "lang": "nl",
+    "page": "code",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/nl/code.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-nl-390x1200",
+    "lang": "nl",
+    "page": "automation",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/nl/automation.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-nl-390x1200",
+    "lang": "nl",
+    "page": "marketing",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/nl/marketing.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-nl-390x1200",
+    "lang": "nl",
+    "page": "aioner",
+    "viewport": {
+      "width": 390,
+      "height": 1200,
+      "name": "mobile"
+    },
+    "url": "http://127.0.0.1:8000/nl/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/nl/aioner.html",
+    "rootScrollWidth": 390,
+    "viewportWidth": 390,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-en-768x1024",
+    "lang": "en",
+    "page": "index",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/",
+    "title": "AIDWEB",
+    "path": "/en/",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-en-768x1024",
+    "lang": "en",
+    "page": "about",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/about.html",
+    "title": "About - AIDWEB",
+    "path": "/en/about.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-en-768x1024",
+    "lang": "en",
+    "page": "design",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/en/design.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-en-768x1024",
+    "lang": "en",
+    "page": "content",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/en/content.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-en-768x1024",
+    "lang": "en",
+    "page": "visual",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/en/visual.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-en-768x1024",
+    "lang": "en",
+    "page": "code",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/en/code.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-en-768x1024",
+    "lang": "en",
+    "page": "automation",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/en/automation.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-en-768x1024",
+    "lang": "en",
+    "page": "marketing",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/en/marketing.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-en-768x1024",
+    "lang": "en",
+    "page": "aioner",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/en/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/en/aioner.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-tr-768x1024",
+    "lang": "tr",
+    "page": "index",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/",
+    "title": "AIDWEB",
+    "path": "/tr/",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-tr-768x1024",
+    "lang": "tr",
+    "page": "about",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/about.html",
+    "title": "About - AIDWEB",
+    "path": "/tr/about.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-tr-768x1024",
+    "lang": "tr",
+    "page": "design",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/tr/design.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-tr-768x1024",
+    "lang": "tr",
+    "page": "content",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/tr/content.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-tr-768x1024",
+    "lang": "tr",
+    "page": "visual",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/tr/visual.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-tr-768x1024",
+    "lang": "tr",
+    "page": "code",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/tr/code.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-tr-768x1024",
+    "lang": "tr",
+    "page": "automation",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/tr/automation.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-tr-768x1024",
+    "lang": "tr",
+    "page": "marketing",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/tr/marketing.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-tr-768x1024",
+    "lang": "tr",
+    "page": "aioner",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/tr/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/tr/aioner.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-nl-768x1024",
+    "lang": "nl",
+    "page": "index",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/",
+    "title": "AIDWEB",
+    "path": "/nl/",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-nl-768x1024",
+    "lang": "nl",
+    "page": "about",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/about.html",
+    "title": "About - AIDWEB",
+    "path": "/nl/about.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-nl-768x1024",
+    "lang": "nl",
+    "page": "design",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/nl/design.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-nl-768x1024",
+    "lang": "nl",
+    "page": "content",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/nl/content.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-nl-768x1024",
+    "lang": "nl",
+    "page": "visual",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/nl/visual.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-nl-768x1024",
+    "lang": "nl",
+    "page": "code",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/nl/code.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-nl-768x1024",
+    "lang": "nl",
+    "page": "automation",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/nl/automation.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-nl-768x1024",
+    "lang": "nl",
+    "page": "marketing",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/nl/marketing.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-nl-768x1024",
+    "lang": "nl",
+    "page": "aioner",
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet"
+    },
+    "url": "http://127.0.0.1:8000/nl/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/nl/aioner.html",
+    "rootScrollWidth": 768,
+    "viewportWidth": 768,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-en-1440x1200",
+    "lang": "en",
+    "page": "index",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/",
+    "title": "AIDWEB",
+    "path": "/en/",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-en-1440x1200",
+    "lang": "en",
+    "page": "about",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/about.html",
+    "title": "About - AIDWEB",
+    "path": "/en/about.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-en-1440x1200",
+    "lang": "en",
+    "page": "design",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/en/design.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-en-1440x1200",
+    "lang": "en",
+    "page": "content",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/en/content.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-en-1440x1200",
+    "lang": "en",
+    "page": "visual",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/en/visual.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-en-1440x1200",
+    "lang": "en",
+    "page": "code",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/en/code.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-en-1440x1200",
+    "lang": "en",
+    "page": "automation",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/en/automation.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-en-1440x1200",
+    "lang": "en",
+    "page": "marketing",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/en/marketing.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-en-1440x1200",
+    "lang": "en",
+    "page": "aioner",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/en/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/en/aioner.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-tr-1440x1200",
+    "lang": "tr",
+    "page": "index",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/",
+    "title": "AIDWEB",
+    "path": "/tr/",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-tr-1440x1200",
+    "lang": "tr",
+    "page": "about",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/about.html",
+    "title": "About - AIDWEB",
+    "path": "/tr/about.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-tr-1440x1200",
+    "lang": "tr",
+    "page": "design",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/tr/design.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-tr-1440x1200",
+    "lang": "tr",
+    "page": "content",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/tr/content.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-tr-1440x1200",
+    "lang": "tr",
+    "page": "visual",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/tr/visual.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-tr-1440x1200",
+    "lang": "tr",
+    "page": "code",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/tr/code.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-tr-1440x1200",
+    "lang": "tr",
+    "page": "automation",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/tr/automation.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-tr-1440x1200",
+    "lang": "tr",
+    "page": "marketing",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/tr/marketing.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-tr-1440x1200",
+    "lang": "tr",
+    "page": "aioner",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/tr/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/tr/aioner.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "index-nl-1440x1200",
+    "lang": "nl",
+    "page": "index",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/",
+    "title": "AIDWEB",
+    "path": "/nl/",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "about-nl-1440x1200",
+    "lang": "nl",
+    "page": "about",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/about.html",
+    "title": "About - AIDWEB",
+    "path": "/nl/about.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "design-nl-1440x1200",
+    "lang": "nl",
+    "page": "design",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/design.html",
+    "title": "Design Tools - AIDWEB",
+    "path": "/nl/design.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "content-nl-1440x1200",
+    "lang": "nl",
+    "page": "content",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/content.html",
+    "title": "Content Tools - AIDWEB",
+    "path": "/nl/content.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "visual-nl-1440x1200",
+    "lang": "nl",
+    "page": "visual",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/visual.html",
+    "title": "Visual Tools - AIDWEB",
+    "path": "/nl/visual.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "code-nl-1440x1200",
+    "lang": "nl",
+    "page": "code",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/code.html",
+    "title": "Code Tools - AIDWEB",
+    "path": "/nl/code.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "automation-nl-1440x1200",
+    "lang": "nl",
+    "page": "automation",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/automation.html",
+    "title": "Automation Tools - AIDWEB",
+    "path": "/nl/automation.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "marketing-nl-1440x1200",
+    "lang": "nl",
+    "page": "marketing",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/marketing.html",
+    "title": "Marketing Tools - AIDWEB",
+    "path": "/nl/marketing.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  },
+  {
+    "id": "aioner-nl-1440x1200",
+    "lang": "nl",
+    "page": "aioner",
+    "viewport": {
+      "width": 1440,
+      "height": 1200,
+      "name": "desktop"
+    },
+    "url": "http://127.0.0.1:8000/nl/aioner.html",
+    "title": "Findtool PAGE",
+    "path": "/nl/aioner.html",
+    "rootScrollWidth": 1440,
+    "viewportWidth": 1440,
+    "pageOverflow": 0,
+    "overflowing": []
+  }
+]

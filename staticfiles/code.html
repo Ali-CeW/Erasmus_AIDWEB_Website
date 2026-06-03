@@ -1,0 +1,699 @@
+{% load static %}
+{% load i18n %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Tools - AIDWEB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --u: calc(100vw / 1728);
+      --red: #ff1b08;
+      --paper: #fff;
+      --soft-paper: #ece8ea;
+      --ink: #000;
+      --display: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      --normal: Arial, Helvetica, sans-serif;
+      --bebas: "Bebas Neue", Arial, Helvetica, sans-serif;
+      --nav-font: "Arimo", Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+    }
+
+    body {
+      margin: 0;
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: #fff;
+      color: var(--ink);
+      font-family: var(--normal);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: 100vw;
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: calc(64 * var(--u));
+      padding: 0 calc(96 * var(--u));
+      background: var(--soft-paper);
+      color: var(--red);
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .brand {
+      font-size: calc(32 * var(--u));
+      line-height: 1;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 4.8vw, 84px);
+      color: var(--ink);
+      font-family: var(--nav-font);
+      font-size: clamp(10px, 1.05vw, 20px);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .hero {
+      position: relative;
+      height: calc(716 * var(--u));
+      overflow: hidden;
+    }
+
+    .hero__shape {
+      position: absolute;
+      left: calc(44 * var(--u));
+      top: 0;
+      width: calc(780 * var(--u));
+      height: auto;
+      z-index: 1;
+    }
+
+    .hero__title-wrap {
+      position: absolute;
+      left: 25%;
+      top: calc(320 * var(--u));
+      width: calc(1020 * var(--u));
+      transform: translateX(-50%);
+      z-index: 2;
+      text-align: center;
+      color: var(--red);
+      animation: fadeUp 650ms ease-out both;
+    }
+
+    .hero__title {
+      margin: 0;
+      font-family: var(--nav-font);
+      font-size: calc(130 * var(--u));
+      line-height: 0.9;
+      text-transform: uppercase;
+    }
+
+    .hero__copy {
+      margin: calc(14 * var(--u)) auto 0;
+      width: calc(930 * var(--u));
+      font-size: calc(24 * var(--u));
+      line-height: 1.15;
+    }
+
+    .small-exp {
+      position: relative;
+      height: calc(1320 * var(--u));
+      overflow: hidden;
+      margin-bottom: calc(120 * var(--u));
+    }
+
+    .small-exp__shape {
+      position: absolute;
+      right: calc(20 * var(--u));
+      top: calc(360 * var(--u));
+      width: calc(800 * var(--u));
+      height: auto;
+      z-index: 1;
+    }
+
+    .small-exp__title {
+      position: absolute;
+      left: calc(148 * var(--u));
+      top: calc(86 * var(--u));
+      margin: 0;
+      color: var(--red);
+      font-family: var(--bebas);
+      font-size: calc(176 * var(--u));
+      line-height: 0.82;
+      text-transform: uppercase;
+      z-index: 2;
+      animation: fadeUp 760ms 90ms ease-out both;
+    }
+
+    .small-exp__copy {
+      position: absolute;
+      left: calc(126 * var(--u));
+      top: calc(486 * var(--u));
+      width: calc(620 * var(--u));
+      margin: 0;
+      color: var(--red);
+      font-size: calc(42 * var(--u));
+      line-height: 1;
+      z-index: 2;
+      animation: fadeUp 760ms 180ms ease-out both;
+    }
+
+.apps-section {
+  min-height: 96vh;
+  background: #F5F5F5;
+  position: relative;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.app-card {
+  background: #F5F5F5;
+  display: flex;
+  overflow: hidden;
+  width: 70vw;
+  height: 70vh;
+  min-height: 250px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.app-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 0.4s ease;
+}
+
+.app-card .hover-img {
+  opacity: 0;
+}
+
+.app-card:hover .hover-img {
+  opacity: 1;
+}
+
+.app-card:hover .default-img {
+  opacity: 0;
+}
+
+    .tool-label {
+      position: absolute;
+      left: calc(24 * var(--u));
+      bottom: calc(18 * var(--u));
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      max-width: calc(100% - 48 * var(--u));
+      min-height: calc(42 * var(--u));
+      padding: 0 calc(14 * var(--u));
+      background: rgba(245, 245, 245, 0.92);
+      color: var(--ink);
+      font-family: var(--nav-font);
+      font-size: calc(22 * var(--u));
+      font-weight: 700;
+      line-height: 1;
+      text-transform: uppercase;
+      white-space: normal;
+    }
+
+    .app-copilot {
+      align-self: flex-start;
+      margin-left: calc(120 * var(--u));
+    }
+
+    .app-replit {
+      align-self: flex-end;
+      margin-right: calc(120 * var(--u));
+    }
+
+    .app-cursor {
+      align-self: flex-start;
+      margin-left: calc(120 * var(--u));
+    }
+
+    .app-codeium {
+      align-self: flex-end;
+      margin-right: calc(120 * var(--u));
+    }
+
+    .app-tabnine {
+      align-self: flex-start;
+      margin-left: calc(120 * var(--u));
+    }
+
+    .info-images {
+      margin-top: calc(120 * var(--u));
+      display: flex;
+      flex-direction: column;
+      gap: calc(72 * var(--u));
+      padding-bottom: calc(80 * var(--u));
+    }
+
+    .info-image-left {
+      width: calc(1200 * var(--u));
+      margin-left: 0;
+    }
+
+    .info-image-center {
+      width: calc(950 * var(--u));
+      align-self: center;
+    }
+
+    .info-image-right {
+      width: calc(1200 * var(--u));
+      align-self: flex-end;
+    }
+
+    .info-images img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      animation: fadeUp 760ms ease-out both;
+    }
+
+    .info-images img:nth-child(2) {
+      animation-delay: 120ms;
+    }
+
+    .info-images img:nth-child(3) {
+      animation-delay: 220ms;
+    }
+
+    .footer {
+      position: relative;
+      background: var(--paper);
+      overflow: hidden;
+      color: #111;
+      margin-top: calc(120 * var(--u));
+    }
+
+    .footer__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: clamp(18px, 4vw, 48px);
+      padding: calc(60 * var(--u)) calc(120 * var(--u));
+      align-items: start;
+    }
+
+    .footer__logo {
+      color: var(--red);
+      font-family: var(--bebas);
+      font-size: calc(26 * var(--u));
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .footer__heading {
+      color: var(--red);
+      font-weight: 400;
+      font-size: calc(18 * var(--u));
+      margin-bottom: calc(8 * var(--u));
+      text-transform: uppercase;
+    }
+
+    .footer__list a {
+      display: block;
+      color: #555;
+      text-decoration: none;
+      margin: calc(6 * var(--u)) 0;
+      font-size: calc(15 * var(--u));
+      font-weight: 400;
+    }
+
+    .footer__contact p {
+      margin: calc(6 * var(--u)) 0;
+      color: #555;
+      font-size: calc(14 * var(--u));
+      font-weight: 400;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid #e9e9e9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: calc(18 * var(--u)) calc(120 * var(--u));
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer__legal {
+      color: #666;
+      font-size: calc(13 * var(--u));
+    }
+
+    .footer__certs {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer__certs img {
+      height: calc(32 * var(--u));
+      display: block;
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(calc(24 * var(--u)));
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 900px) {
+      :root {
+        --u: calc(100vw / 393);
+      }
+
+      .site-header {
+        height: calc(45 * var(--u));
+        padding: 0 calc(16 * var(--u));
+      }
+
+      .brand {
+        font-size: calc(20 * var(--u));
+      }
+
+      .nav {
+        gap: clamp(8px, 2.1vw, 16px);
+        font-size: clamp(8px, 2.25vw, 11px);
+      }
+
+      .hero {
+        height: calc(190 * var(--u));
+      }
+
+      .hero__shape {
+        left: calc(-20 * var(--u));
+        width: calc(210 * var(--u));
+      }
+
+      .hero__title-wrap {
+        top: calc(78 * var(--u));
+        width: calc(330 * var(--u));
+      }
+
+      .hero__title {
+        font-size: calc(53 * var(--u));
+      }
+
+      .hero__copy {
+        width: calc(292 * var(--u));
+        margin-top: calc(4 * var(--u));
+        font-size: calc(10 * var(--u));
+      }
+
+      .small-exp {
+        height: calc(380 * var(--u));
+        margin-bottom: calc(44 * var(--u));
+      }
+
+      .small-exp__shape {
+        right: calc(-70 * var(--u));
+        top: calc(172 * var(--u));
+        width: calc(260 * var(--u));
+      }
+
+      .small-exp__title {
+        left: calc(34 * var(--u));
+        top: calc(30 * var(--u));
+        font-size: calc(67 * var(--u));
+      }
+
+      .small-exp__copy {
+        left: calc(30 * var(--u));
+        top: calc(162 * var(--u));
+        width: calc(194 * var(--u));
+        font-size: calc(14 * var(--u));
+      }
+
+      .apps-section {
+        min-height: calc(1320 * var(--u));
+        gap: calc(58 * var(--u));
+        padding-top: calc(18 * var(--u));
+        padding-bottom: calc(40 * var(--u));
+      }
+
+      .app-card {
+        width: calc(150 * var(--u));
+        height: calc(150 * var(--u));
+      }
+
+      .app-copilot,
+      .app-cursor,
+      .app-tabnine {
+        margin-left: calc(10 * var(--u));
+      }
+
+      .app-replit,
+      .app-codeium {
+        margin-right: calc(10 * var(--u));
+      }
+
+      .info-images {
+        margin-top: calc(48 * var(--u));
+        gap: calc(18 * var(--u));
+      }
+
+      .info-image-left {
+        width: calc(260 * var(--u));
+      }
+
+      .info-image-center {
+        width: calc(244 * var(--u));
+      }
+
+      .info-image-right {
+        width: calc(290 * var(--u));
+      }
+
+      .tool-label {
+        left: calc(8 * var(--u));
+        bottom: calc(8 * var(--u));
+        max-width: calc(100% - 16 * var(--u));
+        min-height: calc(22 * var(--u));
+        padding: 0 calc(7 * var(--u));
+        font-size: calc(8 * var(--u));
+      }
+
+      .footer {
+        margin-top: calc(48 * var(--u));
+      }
+
+      .footer__inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: calc(18 * var(--u));
+        padding: calc(28 * var(--u)) calc(24 * var(--u));
+      }
+
+      .footer__logo {
+        font-size: calc(18 * var(--u));
+      }
+
+      .footer__heading {
+        font-size: calc(10 * var(--u));
+      }
+
+      .footer__list a,
+      .footer__contact p {
+        font-size: calc(9 * var(--u));
+      }
+
+      .footer__bottom {
+        padding: calc(14 * var(--u)) calc(24 * var(--u));
+      }
+
+      .footer__legal {
+        font-size: calc(8 * var(--u));
+      }
+
+      .footer__certs img {
+        height: calc(18 * var(--u));
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="{% static 'responsive.css' %}">
+  <script src="{% static 'site.js' %}" defer></script>
+</head>
+<body class="lang-{{ LANG }}">
+  <main class="page">
+    <header class="site-header">
+      <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="brand">
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">{% trans "Home" %}</a>
+        <a href="about.html">{% trans "About" %}</a>
+        <div class="nav__dropdown">
+          <button class="nav__dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+            {% trans "Categories" %} <span class="nav__dropdown-arrow" aria-hidden="true">&#9660;</span>
+          </button>
+          <ul class="nav__dropdown-menu" role="list">
+            <li><a href="design.html">{% trans "Design" %}</a></li>
+            <li><a href="content.html">{% trans "Content" %}</a></li>
+            <li><a href="visual.html">{% trans "Visual" %}</a></li>
+            <li><a href="code.html">{% trans "Code" %}</a></li>
+            <li><a href="automation.html">{% trans "Automation" %}</a></li>
+            <li><a href="marketing.html">{% trans "Marketing" %}</a></li>
+          </ul>
+        </div>
+        <a href="aioner.html">{% trans "Recommender" %}</a>
+        <a href="#contact">{% trans "Contact" %}</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="code-tools-title">
+      <img class="hero__shape" src="{% get_static_prefix %}images/{{ LANG }}/code/code_tools.png" alt="">
+      <div class="hero__title-wrap">
+        <h1 class="hero__title" id="code-tools-title">{% trans "Code Tools" %}</h1>
+        <p class="hero__copy">{% trans "These tools assist in writing and improving website code. They are useful for developers who want more control and customization." %}</p>
+      </div>
+    </section>
+
+    <section class="small-exp" id="about" aria-labelledby="small-exp-title">
+      <img class="small-exp__shape" src="{% get_static_prefix %}images/{{ LANG }}/code/small_exp.png" alt="">
+      <h2 class="small-exp__title" id="small-exp-title">{% blocktrans %}SHORT<br>EXPLANATION{% endblocktrans %}</h2>
+      <p class="small-exp__copy">{% trans "Code tools are used to write, edit, and manage the code that builds a website. They help developers create structure, style, and functionality using programming languages like HTML, CSS, and JavaScript. These tools are important because clean and efficient code ensures websites work properly and load quickly. Well-written code makes websites more reliable and easier to maintain. They are widely used during the development and testing stages of web development." %}</p>
+    </section>
+
+    <section class="apps-section" aria-label="Featured code tools">
+      <a href="/tool.html?resimad=github&tutorial_link=https://docs.github.com/copilot" class="app-card app-copilot">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/copilot-1.png" alt="GitHub Copilot logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/copilot-2.png" alt="GitHub Copilot description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=replitai&tutorial_link=https://docs.replit.com/replit-ai" class="app-card app-replit">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/replit-1.png" alt="Replit logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/replit-2.png" alt="Replit description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=cursor&tutorial_link=https://docs.cursor.com" class="app-card app-cursor">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/cursor1.png" alt="Cursor logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/cursor2.png" alt="Cursor description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=codeium&tutorial_link=https://docs.codeium.com" class="app-card app-codeium">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/codeium-1.png" alt="Codeium logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/codeium-2.png" alt="Codeium description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=tabnine&tutorial_link=https://docs.tabnine.com" class="app-card app-tabnine">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/tabine-1.png" alt="Tabnine logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/code/tabine-2.png" alt="Tabnine description" class="hover-img">
+      </a>
+    </section>
+
+    <section class="info-images" aria-label="Code notes">
+      <img class="info-image-left" src="{% get_static_prefix %}images/{{ LANG }}/code/text_left_start.png" alt="Code tools warning text">
+      <img class="info-image-center" src="{% get_static_prefix %}images/{{ LANG }}/code/xresch-analytics-3088958 1.png" alt="Code data illustration">
+      <img class="info-image-right" src="{% get_static_prefix %}images/{{ LANG }}/code/text_right_start.png" alt="Testing and debugging text">
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <div class="footer__logo">LOGO</div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__heading">Navigate</div>
+          <div class="footer__list">
+            <a href="index.html">{% trans "Home" %}</a>
+            <a href="design.html">{% trans "Categories" %}</a>
+            <a href="about.html">{% trans "About" %}</a>
+            <a href="#contact">{% trans "Contact" %}</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__heading">Categories</div>
+          <div class="footer__list">
+            <a href="design.html">{% trans "Design" %}</a>
+            <a href="content.html">{% trans "Content" %}</a>
+            <a href="visual.html">{% trans "Visual" %}</a>
+            <a href="code.html">{% trans "Code" %}</a>
+            <a href="automation.html">{% trans "Automation" %}</a>
+            <a href="marketing.html">{% trans "Marketing" %}</a>
+          </div>
+        </div>
+
+        <div class="footer__col footer__contact">
+          <div class="footer__heading">Contact</div>
+          <div class="footer__list">
+            <p>De Wijnpers</p>
+            <p>Karşıyaka Zeki Şairoğlu</p>
+            <p>VET Anatolian High School</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">© <span id="year"></span> Aidweb. {% trans "All rights reserved." %}</div>
+        <div class="footer__certs">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_logo.png" alt="Erasmus logo">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_okul_2_logo.png" alt="Partner logo">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/zks_logo.png" alt="Partner logo">
+        </div>
+      </div>
+    </footer>
+  </main>
+  <script>
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* Kategori dropdown */
+    (function () {
+      var toggle = document.querySelector('.nav__dropdown-toggle');
+      var menu   = toggle && document.querySelector('.nav__dropdown-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open', !open);
+      });
+      document.addEventListener('click', function (e) {
+        if (!toggle.closest('.nav__dropdown').contains(e.target)) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
