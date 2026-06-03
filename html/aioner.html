@@ -1,0 +1,549 @@
+{% load static i18n %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Findtool PAGE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --u: calc(100vw / 1728);
+      --red: #ff1b08;
+      --paper: #efefef;
+      --soft-paper: #faf4f4;
+      --ink: #000;
+      --normal: Arial, Helvetica, sans-serif;
+      --bebas: "Bebas Neue", Arial, Helvetica, sans-serif;
+      --nav-font: "Arimo", Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+    }
+
+    body {
+      margin: 0;
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--normal);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: 100vw;
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: clamp(34px, 3.7vw, 64px);
+      padding: 0 clamp(18px, 5.55vw, 96px);
+      background: var(--soft-paper);
+      color: var(--red);
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .brand {
+      font-size: clamp(17px, 1.85vw, 32px);
+      line-height: 1;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(10px, 4.8vw, 84px);
+      color: var(--ink);
+      font-family: var(--nav-font);
+      font-size: clamp(7px, 1.05vw, 18px);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .nav a,
+    .footer__nav a,
+    .quick-find a {
+      transition: color 180ms ease, opacity 180ms ease, border-color 180ms ease;
+    }
+
+    .nav a:hover,
+    .footer__nav a:hover {
+      color: var(--red);
+    }
+
+    .main {
+      position: relative;
+      background: var(--paper);
+      margin-top: 100px;
+    }
+
+    .main__image {
+      display: block;
+      height: auto;
+    }
+
+    .quick_find_place {
+      position: absolute;
+      left: 25.4%;
+      top: 53.1%;
+      z-index: 3;
+      width: 55.8%;
+    }
+
+    .quick-find__inner {
+      width: 100%;
+    }
+
+    .quick-find__panel {
+      display: grid;
+      gap: clamp(4px, 0.7vw, 9px);
+      width: 100%;
+      margin: 0;
+    }
+
+    .quick-find__search {
+      display: flex;
+      min-height: clamp(20px, 2.95vw, 38px);
+      border: 1px solid var(--red);
+      background: var(--paper);
+    }
+
+    .quick-find__input {
+      min-width: 0;
+      flex: 1;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--normal);
+      font-size: clamp(7px, 0.95vw, 13px);
+      padding: 0 clamp(7px, 1.15vw, 15px);
+      outline: none;
+    }
+
+    .quick-find__button {
+      border: 0;
+      border-left: 1px solid var(--red);
+      background: var(--red);
+      color: #fff;
+      font-family: var(--nav-font);
+      font-size: clamp(7px, 0.86vw, 12px);
+      font-weight: 700;
+      text-transform: uppercase;
+      min-width: clamp(38px, 5.3vw, 70px);
+      padding: 0 clamp(6px, 0.9vw, 12px);
+      cursor: pointer;
+    }
+
+    .quick-find__links {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(4px, 0.62vw, 8px);
+    }
+
+    .quick-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: clamp(17px, 2.15vw, 28px);
+      border: 1px solid var(--red);
+      background: var(--paper);
+      color: var(--red);
+      font-family: var(--nav-font);
+      font-size: clamp(6px, 0.69vw, 9px);
+      font-weight: 700;
+      line-height: 1;
+      text-align: center;
+      padding: 0 6px;
+    }
+
+    .quick-link:hover,
+    .quick-link.is-match {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .category-panels {
+      display: flex;
+      flex-direction: column;
+      margin-top: 100px;
+      background: var(--paper);
+      padding-top: clamp(26px, 5vw, 66px);
+    }
+
+    .category-panels img {
+      display: block;
+    }
+
+    .category-panels__red {
+      align-self: flex-end;
+    }
+
+    .category-panels__black {
+      align-self: flex-start;
+      margin-top: clamp(0px, 1vw, 14px);
+      margin-top: 300px;
+    }
+
+    .footer {
+      position: relative;
+      background: var(--paper);
+      overflow: hidden;
+      color: #111;
+      margin-top: calc(120 * var(--u));
+    }
+
+    .footer__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: clamp(18px, 4vw, 48px);
+      padding: calc(60 * var(--u)) calc(120 * var(--u));
+      align-items: start;
+    }
+
+    .footer__logo {
+      color: var(--red);
+      font-family: var(--bebas);
+      font-size: calc(26 * var(--u));
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .footer__heading {
+      color: var(--red);
+      font-weight: 400;
+      font-size: calc(18 * var(--u));
+      margin-bottom: calc(8 * var(--u));
+      text-transform: uppercase;
+    }
+
+    .footer__list a {
+      display: block;
+      color: #555;
+      text-decoration: none;
+      margin: calc(6 * var(--u)) 0;
+      font-size: calc(15 * var(--u));
+      font-weight: 400;
+    }
+
+    .footer__contact p {
+      margin: calc(6 * var(--u)) 0;
+      color: #555;
+      font-size: calc(14 * var(--u));
+      font-weight: 400;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid #e9e9e9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: calc(18 * var(--u)) calc(120 * var(--u));
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer__legal {
+      color: #666;
+      font-size: calc(13 * var(--u));
+    }
+
+    .footer__certs {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer__certs img {
+      height: calc(32 * var(--u));
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      :root {
+        --u: calc(100vw / 393);
+      }
+
+      .site-header {
+        height: calc(45 * var(--u));
+        padding: 0 calc(16 * var(--u));
+      }
+
+      .brand {
+        font-size: calc(20 * var(--u));
+      }
+
+      .nav {
+        gap: clamp(8px, 2.1vw, 16px);
+        font-size: clamp(8px, 2.25vw, 11px);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .site-header {
+        height: 34px;
+        padding: 0 14px;
+      }
+
+      .brand {
+        font-size: 14px;
+      }
+
+      .nav {
+        gap: clamp(7px, 2.3vw, 14px);
+        font-size: clamp(6px, 1.9vw, 9px);
+      }
+
+      .quick_find_place {
+        left: 31.2%;
+        top: 53.4%;
+        width: 56.3%;
+      }
+
+      .quick-find__panel {
+        gap: 3px;
+      }
+
+      .quick-find__search {
+        min-height: 16px;
+      }
+
+      .quick-find__input {
+        font-size: 6px;
+        padding: 0 5px;
+      }
+
+      .quick-find__button {
+        min-width: 30px;
+        font-size: 6px;
+        padding: 0 4px;
+      }
+
+      .quick-find__links {
+        gap: 3px;
+      }
+
+      .quick-link {
+        min-height: 14px;
+        font-size: 5px;
+        padding: 0 3px;
+      }
+
+      .category-panels {
+        padding-top: 18px;
+      }
+
+      .footer {
+        margin-top: 34px;
+      }
+
+      .footer__inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        padding: 28px 24px;
+      }
+
+      .footer__logo {
+        font-size: 18px;
+      }
+
+      .footer__heading {
+        font-size: 10px;
+      }
+
+      .footer__list a,
+      .footer__contact p {
+        font-size: 9px;
+      }
+
+      .footer__bottom {
+        padding: 14px 24px;
+      }
+
+      .footer__legal {
+        font-size: 8px;
+      }
+
+      .footer__certs img {
+        height: 18px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="{% static 'responsive.css' %}">
+  <script src="{% static 'site.js' %}" defer></script>
+</head>
+<body class="lang-{{ LANG }}">
+  <main class="page">
+    <header class="site-header">
+      <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="brand">
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">{% trans "Home" %}</a>
+        <a href="about.html">{% trans "About" %}</a>
+        <div class="nav__dropdown">
+          <button class="nav__dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+            {% trans "Categories" %} <span class="nav__dropdown-arrow" aria-hidden="true">&#9660;</span>
+          </button>
+          <ul class="nav__dropdown-menu" role="list">
+            <li><a href="design.html">{% trans "Design" %}</a></li>
+            <li><a href="content.html">{% trans "Content" %}</a></li>
+            <li><a href="visual.html">{% trans "Visual" %}</a></li>
+            <li><a href="code.html">{% trans "Code" %}</a></li>
+            <li><a href="automation.html">{% trans "Automation" %}</a></li>
+            <li><a href="marketing.html">{% trans "Marketing" %}</a></li>
+          </ul>
+        </div>
+        <a href="aioner.html">{% trans "Recommender" %}</a>
+        <a href="#contact">{% trans "Contact" %}</a>
+      </nav>
+    </header>
+
+    <section class="main" aria-label="{% trans 'Find tools fast' %}">
+      <img class="main__image" src="{% get_static_prefix %}images/{{ LANG }}/Group 64.png" alt="AIDWEB Recommender System">
+      <div class="quick_find_place">
+        <div class="quick-find__inner">
+          <div class="quick-find__panel">
+            <form class="quick-find__search" id="quickSearch" role="search">
+              <input class="quick-find__input" id="quickSearchInput" type="search" placeholder="{% trans 'Search tools or categories' %}" aria-label="{% trans 'Search tools or categories' %}">
+              <button class="quick-find__button" type="submit">{% trans "GO" %}</button>
+            </form>
+            <div class="quick-find__links" id="quickLinks" aria-label="{% trans 'Quick links' %}">
+              <a class="quick-link" href="design.html" data-keywords="design tools figma ui ux">{% trans "Design Tools" %}</a>
+              <a class="quick-link" href="content.html" data-keywords="content tools writing copy chatgpt">{% trans "Content Tools" %}</a>
+              <a class="quick-link" href="visual.html" data-keywords="visual tools image dalle canva midjourney">{% trans "Visual Tools" %}</a>
+              <a class="quick-link" href="code.html" data-keywords="code tools developer copilot cursor">{% trans "Code Tools" %}</a>
+              <a class="quick-link" href="automation.html" data-keywords="automation tools workflow make zapier uipath">{% trans "Automation Tools" %}</a>
+              <a class="quick-link" href="marketing.html" data-keywords="marketing tools campaign ads seo social">{% trans "Marketing Tools" %}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-panels" id="categories" aria-label="Tool categories">
+      <img class="category-panels__red" src="{% get_static_prefix %}images/{{ LANG }}/Group 66.png" alt="Design, content, and visual tools">
+      <img class="category-panels__black" src="{% get_static_prefix %}images/{{ LANG }}/Group 67.png" alt="Code, automation, and marketing tools">
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <div class="footer__logo">LOGO</div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__heading">{% trans "Navigate" %}</div>
+          <div class="footer__list">
+            <a href="index.html">{% trans "Home" %}</a>
+            <a href="#categories">{% trans "Categories" %}</a>
+            <a href="about.html">{% trans "About" %}</a>
+            <a href="#contact">{% trans "Contact" %}</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__heading">{% trans "Categories" %}</div>
+          <div class="footer__list">
+            <a href="design.html">{% trans "Design" %}</a>
+            <a href="content.html">{% trans "Content" %}</a>
+            <a href="visual.html">{% trans "Visual" %}</a>
+            <a href="code.html">{% trans "Code" %}</a>
+            <a href="automation.html">{% trans "Automation" %}</a>
+            <a href="marketing.html">{% trans "Marketing" %}</a>
+          </div>
+        </div>
+
+        <div class="footer__col footer__contact">
+          <div class="footer__heading">{% trans "Contact" %}</div>
+          <div class="footer__list">
+            <p>De Wijmpers</p>
+            <p>Karşıyaka Zeki Şairoğlu</p>
+            <p>VET Anatolian High School</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">© <span id="year"></span> Aidweb. {% trans "All rights reserved." %}</div>
+        <div class="footer__certs">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_logo.png" alt="Erasmus logo">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_okul_2_logo.png" alt="Partner logo">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/zks_logo.png" alt="Partner logo">
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const quickSearch = document.getElementById('quickSearch');
+    const quickSearchInput = document.getElementById('quickSearchInput');
+    const quickLinks = Array.from(document.querySelectorAll('.quick-link'));
+
+    function updateQuickMatches() {
+      const query = quickSearchInput.value.trim().toLowerCase();
+
+      quickLinks.forEach((link) => {
+        const haystack = `${link.textContent} ${link.dataset.keywords || ''}`.toLowerCase();
+        link.classList.toggle('is-match', Boolean(query) && haystack.includes(query));
+      });
+    }
+
+    quickSearchInput.addEventListener('input', updateQuickMatches);
+    quickSearch.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const firstMatch = quickLinks.find((link) => link.classList.contains('is-match')) || quickLinks[0];
+      window.location.href = firstMatch.href;
+    });
+
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* Kategori dropdown */
+    (function () {
+      var toggle = document.querySelector('.nav__dropdown-toggle');
+      var menu   = toggle && document.querySelector('.nav__dropdown-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open', !open);
+      });
+      document.addEventListener('click', function (e) {
+        if (!toggle.closest('.nav__dropdown').contains(e.target)) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

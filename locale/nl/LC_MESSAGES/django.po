@@ -1,0 +1,419 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-31 22:49+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\config\settings.py:111
+msgid "English"
+msgstr "Engels"
+
+#: .\config\settings.py:112
+msgid "Turkish"
+msgstr "Turks"
+
+#: .\config\settings.py:113
+msgid "Dutch"
+msgstr "Nederlands"
+
+#: .\html\about.html:472 .\html\code.html:553 .\html\code.html:617
+#: .\html\content.html:477 .\html\content.html:533 .\html\design.html:625
+#: .\html\design.html:701 .\html\index.html:1159 .\html\index.html:1260
+#: .\html\visual.html:469 .\html\visual.html:533
+msgid "Home"
+msgstr "Startpagina"
+
+#: .\html\about.html:473 .\html\code.html:554 .\html\code.html:619
+#: .\html\content.html:478 .\html\content.html:535 .\html\design.html:626
+#: .\html\design.html:703 .\html\index.html:1160 .\html\index.html:1262
+#: .\html\visual.html:470 .\html\visual.html:535
+msgid "About"
+msgstr "Over ons"
+
+#: .\html\about.html:474 .\html\code.html:555 .\html\code.html:618
+#: .\html\content.html:479 .\html\content.html:534 .\html\content.html:541
+#: .\html\design.html:627 .\html\design.html:702 .\html\design.html:709
+#: .\html\index.html:1161 .\html\index.html:1261 .\html\index.html:1268
+#: .\html\visual.html:471 .\html\visual.html:534 .\html\visual.html:541
+msgid "Categories"
+msgstr "Categorieën"
+
+#: .\html\about.html:475 .\html\code.html:556 .\html\content.html:480
+#: .\html\design.html:628 .\html\index.html:1162 .\html\visual.html:472
+msgid "Recommender"
+msgstr "Aanbeveler"
+
+#: .\html\about.html:476 .\html\code.html:557 .\html\code.html:620
+#: .\html\content.html:481 .\html\content.html:536 .\html\content.html:553
+#: .\html\design.html:629 .\html\design.html:704 .\html\design.html:721
+#: .\html\index.html:1163 .\html\index.html:1263 .\html\index.html:1280
+#: .\html\visual.html:473 .\html\visual.html:536 .\html\visual.html:553
+msgid "Contact"
+msgstr "Contact"
+
+#: .\html\about.html:481
+msgid "About AIDWEB"
+msgstr "Over AIDWEB"
+
+#: .\html\about.html:482
+msgid "AIDWEB intro video"
+msgstr "AIDWEB introductievideo"
+
+#: .\html\about.html:483
+msgid "Play intro video"
+msgstr "Introductievideo afspelen"
+
+#: .\html\about.html:487
+msgid "AIDWEB overview slider"
+msgstr "AIDWEB overzicht slider"
+
+#: .\html\about.html:489
+msgid "AIDWEB overview"
+msgstr "AIDWEB overzicht"
+
+#: .\html\about.html:492
+msgid ""
+"AIDWEB is a platform designed to help individuals, creators, and businesses "
+"discover the best AI tools available today. With the rapid growth of "
+"artificial intelligence, finding the right tools for your needs can be "
+"overwhelming. AIDWEB simplifies that process by organizing powerful AI "
+"solutions into clear and accessible categories."
+msgstr ""
+"AIDWEB is een platform ontworpen om individuen, makers en bedrijven te "
+"helpen de beste AI-tools van vandaag te ontdekken. Met de snelle groei van "
+"kunstmatige intelligentie kan het overweldigend zijn om de juiste tools voor "
+"uw behoeften te vinden. AIDWEB vereenvoudigt dat proces door krachtige AI-"
+"oplossingen onder te verdelen in duidelijke en toegankelijke categorieën."
+
+#: .\html\about.html:495
+msgid ""
+"We carefully select and present AI tools based on their usefulness, "
+"innovation, and ease of use. Each category is structured to help you quickly "
+"find what you need without wasting time searching across multiple platforms. "
+"AIDWEB is built for everyone, from beginners exploring AI for the first time "
+"to professionals looking to enhance their workflow with advanced tools."
+msgstr ""
+"We selecteren en presenteren AI-tools zorgvuldig op basis van hun nut, "
+"innovatie en gebruiksgemak. Elke categorie is gestructureerd om u te helpen "
+"snel te vinden wat u nodig heeft, zonder tijd te verspillen aan het zoeken "
+"op meerdere platforms. AIDWEB is gebouwd voor iedereen, van beginners die AI "
+"voor het eerst verkennen tot professionals die hun workflow willen "
+"verbeteren met geavanceerde tools."
+
+#: .\html\about.html:498
+msgid ""
+"Our goal is to make AI easy to understand and practical to use. Whether you "
+"are looking for tools to design websites, generate content, create visuals, "
+"or improve productivity, AIDWEB brings everything together in one place."
+msgstr ""
+"Ons doel is om AI gemakkelijk te begrijpen en praktisch in gebruik te maken. "
+"Of u nu op zoek bent naar tools om websites te ontwerpen, content te "
+"genereren, visuals te creëren of de productiviteit te verbeteren, AIDWEB "
+"brengt alles samen op één plek."
+
+#: .\html\about.html:501
+msgid "About slider controls"
+msgstr "Over slider bedieningselementen"
+
+#: .\html\about.html:503
+msgid "Previous slide"
+msgstr "Vorige dia"
+
+#: .\html\about.html:504
+msgid "Next slide"
+msgstr "Volgende dia"
+
+#: .\html\about.html:505
+msgid "Carousel pages"
+msgstr "Carrousel pagina's"
+
+#: .\html\about.html:506
+msgid "Go to slide 1"
+msgstr "Ga naar dia 1"
+
+#: .\html\about.html:507
+msgid "Go to slide 2"
+msgstr "Ga naar dia 2"
+
+#: .\html\about.html:508
+msgid "Go to slide 3"
+msgstr "Ga naar dia 3"
+
+#: .\html\about.html:518
+msgid "What you will find on AIDWEB"
+msgstr "Wat je vindt op AIDWEB"
+
+#: .\html\about.html:520
+msgid "Curated AI tools across multiple categories."
+msgstr "Zorgvuldig geselecteerde AI-tools in verschillende categorieën."
+
+#: .\html\about.html:521
+msgid "Clear descriptions and use cases."
+msgstr "Duidelijke beschrijvingen en toepassingen"
+
+#: .\html\about.html:522
+msgid "Easy navigation to the right tool fast."
+msgstr "Eenvoudige navigatie om snel de juiste tool te vinden"
+
+#: .\html\about.html:523
+msgid "Resources to help you build, design, and create with AI."
+msgstr "Hulpmiddelen om met AI te bouwen, ontwerpen en creëren"
+
+#: .\html\about.html:530
+msgid "Why AIDWEB"
+msgstr "WAAROM AIDWEB"
+
+#: .\html\about.html:531
+msgid ""
+"Because AI should work for you, not confuse you. AIDWEB helps you discover "
+"the right tools so you can focus on creating, building, and growing."
+msgstr ""
+"Omdat AI voor jou moet werken, niet voor verwarring moet zorgen. AIDWEB "
+"helpt je de juiste tools te ontdekken, zodat jij je kunt focussen op "
+"creëren, bouwen en groeien."
+
+#: .\html\code.html:564 .\html\index.html:1183
+msgid "Code Tools"
+msgstr "Code Tools"
+
+#: .\html\code.html:565
+msgid ""
+"These tools assist in writing and improving website code. They are useful "
+"for developers who want more control and customization."
+msgstr ""
+"Deze tools helpen bij het schrijven en verbeteren van de code van een "
+"website. Ze zijn nuttig voor ontwikkelaars die meer controle en maatwerk "
+"willen."
+
+#: .\html\code.html:571 .\html\content.html:494 .\html\design.html:643
+#: .\html\visual.html:486
+msgid "SHORT<br>EXPLANATION"
+msgstr "KORTE<br>UITLEG"
+
+#: .\html\code.html:572
+msgid ""
+"Code tools are used to write, edit, and manage the code that builds a "
+"website. They help developers create structure, style, and functionality "
+"using programming languages like HTML, CSS, and JavaScript. These tools are "
+"important because clean and efficient code ensures websites work properly "
+"and load quickly. Well-written code makes websites more reliable and easier "
+"to maintain. They are widely used during the development and testing stages "
+"of web development."
+msgstr ""
+"Code tools worden gebruikt om de code te schrijven, bewerken en beheren die "
+"een website opbouwt. Ze helpen ontwikkelaars structuur, stijl en "
+"functionaliteit te creëren met programmeertalen zoals HTML, CSS en "
+"JavaScript. Deze tools zijn belangrijk omdat schone en efficiënte code "
+"ervoor zorgt dat websites correct werken en snel laden. Goed geschreven code "
+"maakt websites betrouwbaarder en makkelijker te onderhouden. Ze worden veel "
+"gebruikt tijdens de ontwikkel- en testfase van webontwikkeling."
+
+#: .\html\code.html:627 .\html\content.html:543 .\html\design.html:711
+#: .\html\index.html:1270 .\html\visual.html:543
+msgid "Design"
+msgstr "Design"
+
+#: .\html\code.html:628 .\html\content.html:544 .\html\design.html:712
+#: .\html\index.html:1271 .\html\visual.html:544
+msgid "Content"
+msgstr "Content"
+
+#: .\html\code.html:629 .\html\content.html:545 .\html\design.html:713
+#: .\html\index.html:1272 .\html\visual.html:545
+msgid "Visual"
+msgstr "Visueel"
+
+#: .\html\code.html:630 .\html\content.html:546 .\html\design.html:714
+#: .\html\index.html:1273 .\html\visual.html:546
+msgid "Code"
+msgstr "Code"
+
+#: .\html\code.html:631 .\html\content.html:547 .\html\design.html:715
+#: .\html\index.html:1274 .\html\visual.html:547
+msgid "Automation"
+msgstr "Automatisering"
+
+#: .\html\code.html:632 .\html\content.html:548 .\html\design.html:716
+#: .\html\index.html:1275 .\html\visual.html:548
+msgid "Marketing"
+msgstr "Marketing"
+
+#: .\html\code.html:646 .\html\content.html:562 .\html\design.html:730
+#: .\html\index.html:1288 .\html\visual.html:562
+msgid "All rights reserved."
+msgstr "Alle rechten voorbehouden."
+
+#: .\html\content.html:488 .\html\index.html:1181
+msgid "Content Tools"
+msgstr "Content Tools"
+
+#: .\html\content.html:489
+msgid ""
+"These tools help you write text for websites such as homepages, blogs, and "
+"product descriptions. They make it faster to create clear and professional "
+"content."
+msgstr ""
+"Deze tools helpen u tekst te schrijven voor websites zoals de homepage, "
+"blogs en productbeschrijvingen. Ze maken het sneller om duidelijke en "
+"professionele content te creëren."
+
+#: .\html\content.html:495
+msgid ""
+"Content tools are used to create and manage the written and visual content "
+"of a website. They help users produce blog posts, product descriptions, and "
+"other types of content before and after a website is developed."
+msgstr ""
+"Content tools worden gebruikt om de geschreven en visuele content van een "
+"website te creëren en te beheren. Ze helpen gebruikers blogposts, "
+"productbeschrijvingen en andere soorten content te produceren voordat en "
+"nadat een website is ontwikkeld."
+
+#: .\html\content.html:496
+msgid ""
+"These tools are important because high-quality content improves "
+"communication and keeps visitors engaged. Clear and relevant content makes "
+"websites more informative and easier to understand. They are widely used "
+"throughout the content creation and marketing process."
+msgstr ""
+"Deze tools zijn belangrijk omdat kwalitatieve content de communicatie "
+"verbetert en bezoekers betrokken houdt. Duidelijke en relevante content "
+"maakt websites informatiever en begrijpelijker. Ze worden veel gebruikt in "
+"het contentcreatie- en marketingproces."
+
+#: .\html\content.html:531 .\html\design.html:699 .\html\index.html:1258
+#: .\html\visual.html:531
+msgid "Navigate"
+msgstr "Navigatie"
+
+#: .\html\design.html:636 .\html\index.html:1180
+msgid "Design Tools"
+msgstr "Design Tools"
+
+#: .\html\design.html:637
+msgid ""
+"Discover the best AI-powered design tools to elevate your creativity and "
+"streamline your workflow."
+msgstr ""
+"Ontdek de beste door AI aangedreven ontwerptools om uw creativiteit te "
+"verhogen en uw workflow te stroomlijnen."
+
+#: .\html\design.html:688
+msgid "INTERFACE<br>WITH IMPACT"
+msgstr "INTERFACE<br>MET IMPACT"
+
+#: .\html\index.html:1176
+msgid "Search AI tools or categories"
+msgstr "Zoek AI-tools of categorieën"
+
+#: .\html\index.html:1177
+msgid "Search"
+msgstr "Zoeken"
+
+#: .\html\index.html:1179
+msgid "Quick links"
+msgstr "Snelle links"
+
+#: .\html\index.html:1182 .\html\visual.html:480
+msgid "Visual Tools"
+msgstr "Visuele Tools"
+
+#: .\html\index.html:1184
+msgid "Automation Tools"
+msgstr "Automatisering Tools"
+
+#: .\html\index.html:1185
+msgid "Marketing Tools"
+msgstr "Marketing Tools"
+
+#: .\html\index.html:1200
+msgid "About the"
+msgstr "Over de"
+
+#: .\html\index.html:1203
+msgid "Website"
+msgstr "Website"
+
+#: .\html\index.html:1207
+msgid "More Here"
+msgstr "Meer Hier"
+
+#: .\html\index.html:1214
+msgid "Trending"
+msgstr "Populaire"
+
+#: .\html\index.html:1215
+msgid "Tools"
+msgstr "Tools"
+
+#: .\html\visual.html:481
+msgid ""
+"These tools are used to create or edit images and graphics for websites. "
+"They improve the visual appearance and make websites more attractive."
+msgstr ""
+"Deze tools worden gebruikt om afbeeldingen en grafische elementen voor "
+"websites te maken of te bewerken. Ze verbeteren de visuele uitstraling en "
+"maken websites aantrekkelijker."
+
+#: .\html\visual.html:487
+msgid ""
+"Visual tools are used to create graphics, images, and other visual elements "
+"for a website. They help designers produce logos, illustrations, and visual "
+"content that enhance the overall look of a site."
+msgstr ""
+"Visual tools worden gebruikt om graphics, afbeeldingen en andere visuele "
+"elementen voor een website te creëren. Ze helpen ontwerpers bij het maken "
+"van logo’s, illustraties en visuele content die de algemene uitstraling van "
+"een site verbeteren."
+
+#: .\html\visual.html:488
+msgid ""
+"These tools are important because strong visuals attract attention and "
+"improve user engagement. Clear and appealing images make websites more "
+"attractive and easier to understand. They are widely used during the design "
+"and content creation stages of web development."
+msgstr ""
+"Deze tools zijn belangrijk omdat sterke visuals de aandacht trekken en de "
+"betrokkenheid van gebruikers vergroten. Duidelijke en aantrekkelijke "
+"afbeeldingen maken websites aantrekkelijker en makkelijker te begrijpen. Ze "
+"worden veel gebruikt tijdens de ontwerp- en contentcreatiefase van "
+"webontwikkeling."
+
+#: .\html\tool.html
+msgid "BACK"
+msgstr "TERUG"
+
+#: .\html\tool.html
+msgid "TOOL"
+msgstr "TOOL"
+
+#: .\html\tool.html
+msgid "TUTORIAL"
+msgstr "INSTRUCTIE"
+
+#: .\html\tool.html
+msgid "ABOUT"
+msgstr "OVER"
+
+#: .\html\tool.html
+msgid "THE TOOL"
+msgstr "DE TOOL"
+
+#: .\html\tool.html
+msgid "This tool helps you work smarter and faster using artificial intelligence."
+msgstr "Deze tool helpt je slimmer en sneller te werken met behulp van kunstmatige intelligentie."
+
+

@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "buildCommand": "pip install -r requirements.txt && python manage.py collectstatic --noinput",
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python",
+      "config": {
+        "maxLambdaSize": "15mb",
+        "includeFiles": [
+          "html/**",
+          "config/**",
+          "pages/**",
+          "locale/**",
+          "staticfiles/**",
+          "manage.py"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/api/index.py"
+    }
+  ],
+  "env": {
+    "DJANGO_DEBUG": "False",
+    "DJANGO_ALLOWED_HOSTS": ".vercel.app"
+  }
+}

@@ -1,0 +1,503 @@
+{% load static %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - AIDWEB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --u: calc(100vw / 1728);
+            --red: #ff1a00;
+            --paper: #efefef;
+            --soft-paper: #faf4f4;
+            --black: #000;
+            --white: #fff;
+            --ink: #000;
+            --bebas: "Bebas Neue", Arial, Helvetica, sans-serif;
+            --nav-font: "Arimo", Arial, Helvetica, sans-serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        html,
+        body {
+            margin: 0;
+            width: 100%;
+            min-height: 100%;
+            background: #000;
+            color: #fff;
+            font-family: "Arimo", Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .site-header {
+            position: sticky;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: calc(64 * var(--u));
+            padding: 0 calc(96 * var(--u));
+            background: var(--soft-paper);
+            color: var(--red);
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .brand {
+            color: var(--red);
+            text-decoration: none;
+            font-size: calc(32 * var(--u));
+            line-height: 1;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: clamp(14px, 4.8vw, 84px);
+            color: var(--ink);
+            font-family: var(--nav-font);
+            font-size: clamp(10px, 1.05vw, 20px);
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .nav a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        .carousel {
+            position: relative;
+            height: 100vh;
+            min-height: 540px;
+            background: #000;
+            overflow: hidden;
+        }
+
+        .slides-viewport {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            touch-action: pan-y;
+        }
+
+        .slides-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 420ms cubic-bezier(.2, .75, .2, 1);
+        }
+
+        .slide {
+            flex: 0 0 100vw;
+            width: 100vw;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #000;
+            padding: 0;
+        }
+
+        .slide-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100vw;
+            height: 100%;
+            text-decoration: none;
+        }
+
+        .slide-card img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            user-select: none;
+            pointer-events: none;
+        }
+
+        .slide-card img[src^="template/"] {
+            object-position: top center;
+        }
+
+        .slide-card:focus-visible {
+            outline: 2px solid var(--red);
+            outline-offset: 10px;
+        }
+
+        .arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: clamp(44px, 4.1vw, 72px);
+            height: clamp(44px, 4.1vw, 72px);
+            border: 2px solid var(--red);
+            border-radius: clamp(6px, 0.5vw, 8px);
+            background: rgba(0, 0, 0, 0.28);
+            color: var(--red);
+            font-size: clamp(30px, 2.8vw, 48px);
+            line-height: 1;
+            cursor: pointer;
+            z-index: 5;
+            padding: 0 0 4px;
+            opacity: .95;
+        }
+
+        .arrow-prev { left: clamp(10px, 1.5vw, 28px); }
+        .arrow-next { right: clamp(10px, 1.5vw, 28px); }
+
+        .footer {
+            position: relative;
+            background: var(--paper);
+            overflow: hidden;
+            color: #111;
+        }
+
+        .footer__inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: clamp(18px, 4vw, 48px);
+            padding: calc(60 * var(--u)) calc(120 * var(--u));
+            align-items: start;
+        }
+
+                .footer__logo {
+                    color: var(--red);
+                    font-family: var(--bebas);
+                    font-size: calc(26 * var(--u));
+                    font-weight: 400;
+                    text-transform: uppercase;
+                }
+
+                .footer__heading {
+                    color: var(--red);
+                    font-weight: 400;
+                    font-size: calc(18 * var(--u));
+                    margin-bottom: calc(8 * var(--u));
+                    text-transform: uppercase;
+                }
+
+                .footer__list a {
+                    display: block;
+                    color: #555;
+                    text-decoration: none;
+                    margin: calc(6 * var(--u)) 0;
+                    font-size: calc(15 * var(--u));
+                    font-weight: 400;
+                }
+
+                .footer__contact p {
+                    margin: calc(6 * var(--u)) 0;
+                    color: #555;
+                    font-size: calc(14 * var(--u));
+                    font-weight: 400;
+                }
+
+        .footer__bottom {
+            border-top: 1px solid #e9e9e9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: calc(18 * var(--u)) calc(120 * var(--u));
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .footer__legal {
+            color: #666;
+            font-size: calc(13 * var(--u));
+        }
+
+        .footer__certs {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer__certs img {
+            height: calc(32 * var(--u));
+            display: block;
+        }
+
+        @media (max-width: 900px) {
+            .site-header {
+                padding: 0 clamp(16px, 4vw, 28px);
+                height: 44px;
+            }
+
+            .brand {
+                font-size: clamp(20px, 5vw, 28px);
+            }
+
+            .nav {
+                gap: clamp(8px, 2.1vw, 16px);
+                font-size: clamp(8px, 2.25vw, 11px);
+            }
+
+            .carousel {
+                height: 100vh;
+            }
+
+            .arrow {
+                width: 40px;
+                height: 40px;
+                font-size: 28px;
+            }
+
+            .footer__inner {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+                padding: 28px 24px;
+            }
+
+            .footer__logo {
+                font-size: 18px;
+            }
+
+            .footer__heading {
+                font-size: 10px;
+            }
+
+            .footer__list a,
+            .footer__contact p {
+                font-size: 9px;
+            }
+
+            .footer__bottom {
+                padding: 14px 24px;
+            }
+
+            .footer__legal {
+                font-size: 8px;
+            }
+
+            .footer__certs img {
+                height: 18px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="{% static 'responsive.css' %}">
+    <script src="{% static 'site.js' %}" defer></script>
+</head>
+<body class="lang-{{ LANG }}">
+    <header class="site-header">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="brand">
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <div class="nav__dropdown">
+          <button class="nav__dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+            {% trans "Categories" %} <span class="nav__dropdown-arrow" aria-hidden="true">&#9660;</span>
+          </button>
+          <ul class="nav__dropdown-menu" role="list">
+            <li><a href="design.html">{% trans "Design" %}</a></li>
+            <li><a href="content.html">{% trans "Content" %}</a></li>
+            <li><a href="visual.html">{% trans "Visual" %}</a></li>
+            <li><a href="code.html">{% trans "Code" %}</a></li>
+            <li><a href="automation.html">{% trans "Automation" %}</a></li>
+            <li><a href="marketing.html">{% trans "Marketing" %}</a></li>
+          </ul>
+        </div>
+            <a href="aioner.html">Recommender</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="carousel" aria-label="Tool categories carousel">
+        <button class="arrow arrow-prev" type="button" aria-label="Previous category">‹</button>
+        <button class="arrow arrow-next" type="button" aria-label="Next category">›</button>
+
+        <div class="slides-viewport">
+            <div class="slides-track">
+                <section class="slide" aria-label="Design tools">
+                    <a class="slide-card" href="design.html" aria-label="Open design page">
+                        <img src="{% get_static_prefix %}images/{{ LANG }}/careousel/desıgn.png" alt="Design tools">
+                    </a>
+                </section>
+
+                <section class="slide" aria-label="Content tools">
+                    <a class="slide-card" href="content.html" aria-label="Open content page">
+                        <img src="{% get_static_prefix %}images/{{ LANG }}/careousel/content.png" alt="Content tools">
+                    </a>
+                </section>
+
+                <section class="slide" aria-label="Visual tools">
+                    <a class="slide-card" href="visual.html" aria-label="Open visual page">
+                        <img src="{% get_static_prefix %}images/{{ LANG }}/careousel/vısual.png" alt="Visual tools">
+                    </a>
+                </section>
+
+                <section class="slide" aria-label="Code tools">
+                    <a class="slide-card" href="code.html" aria-label="Open code page">
+                        <img src="{% get_static_prefix %}images/{{ LANG }}/careousel/code.png" alt="Code tools">
+                    </a>
+                </section>
+
+                <section class="slide" aria-label="Automation tools">
+                    <a class="slide-card" href="automation.html" aria-label="Open automation page">
+                        <img src="{% static 'template/automation_tools.png' %}" alt="Automation tools">
+                    </a>
+                </section>
+
+                <section class="slide" aria-label="Marketing tools">
+                    <a class="slide-card" href="marketing.html" aria-label="Open marketing page">
+                        <img src="{% static 'template/marketing_tools.png' %}" alt="Marketing tools">
+                    </a>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="contact" aria-label="AIDWEB footer">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <div class="footer__logo">LOGO</div>
+            </div>
+
+            <div class="footer__col">
+                <div class="footer__heading">Navigate</div>
+                <div class="footer__list">
+                    <a href="index.html">Home</a>
+                    <a href="design.html">Categories</a>
+                    <a href="about.html">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer__col">
+                <div class="footer__heading">Categories</div>
+                <div class="footer__list">
+                    <a href="design.html">Design</a>
+                    <a href="content.html">Content</a>
+                    <a href="visual.html">Visual</a>
+                    <a href="code.html">Code</a>
+                    <a href="automation.html">Automation</a>
+                    <a href="marketing.html">Marketing</a>
+                </div>
+            </div>
+
+            <div class="footer__col footer__contact">
+                <div class="footer__heading">Contact</div>
+                <div class="footer__list">
+                    <p>De Wijmpers</p>
+                    <p>Karşıyaka Zeki Şairoğlu</p>
+                    <p>VET Anatolian High School</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="footer__legal">© <span id="year"></span> Aidweb. All rights reserved.</div>
+            <div class="footer__certs">
+                <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_logo.png" alt="Erasmus logo">
+                <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_okul_2_logo.png" alt="Partner logo">
+                <img src="{% get_static_prefix %}images/{{ LANG }}/zks_logo.png" alt="Partner logo">
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const viewport = document.querySelector(".slides-viewport");
+            const track = document.querySelector(".slides-track");
+            const slides = Array.from(document.querySelectorAll(".slide"));
+            const prevButton = document.querySelector(".arrow-prev");
+            const nextButton = document.querySelector(".arrow-next");
+            let index = 0;
+            let startX = 0;
+            let currentX = 0;
+            let isPointerDown = false;
+            const swipeThreshold = 60;
+
+            function getOffset(activeIndex) {
+                return -(activeIndex * window.innerWidth);
+            }
+
+            function goTo(targetIndex, animated) {
+                const useAnimation = animated !== false;
+                const count = slides.length;
+                index = (targetIndex + count) % count;
+                track.style.transition = useAnimation ? "transform 420ms cubic-bezier(.2,.75,.2,1)" : "none";
+                track.style.transform = "translateX(" + getOffset(index) + "px)";
+            }
+
+            prevButton.addEventListener("click", function () { goTo(index - 1); });
+            nextButton.addEventListener("click", function () { goTo(index + 1); });
+
+            window.addEventListener("keydown", function (event) {
+                if (event.key === "ArrowLeft") { goTo(index - 1); }
+                if (event.key === "ArrowRight") { goTo(index + 1); }
+            });
+
+            viewport.addEventListener("pointerdown", function (event) {
+                if (event.button !== 0) { return; }
+                isPointerDown = true;
+                startX = event.clientX;
+                currentX = event.clientX;
+                track.style.transition = "none";
+                viewport.setPointerCapture(event.pointerId);
+            });
+
+            viewport.addEventListener("pointermove", function (event) {
+                if (!isPointerDown) { return; }
+                currentX = event.clientX;
+                const delta = currentX - startX;
+                track.style.transform = "translateX(" + (getOffset(index) + delta) + "px)";
+            });
+
+            function endSwipe(pointerId) {
+                if (!isPointerDown) { return; }
+                isPointerDown = false;
+                const delta = currentX - startX;
+                viewport.releasePointerCapture(pointerId);
+                if (Math.abs(delta) > swipeThreshold) {
+                    goTo(index + (delta < 0 ? 1 : -1));
+                    return;
+                }
+                goTo(index);
+            }
+
+            viewport.addEventListener("pointerup", function (event) { endSwipe(event.pointerId); });
+            viewport.addEventListener("pointercancel", function (event) { endSwipe(event.pointerId); });
+            window.addEventListener("resize", function () { goTo(index, false); });
+            goTo(0, false);
+
+            const yearEl = document.getElementById("year");
+            if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+        })();
+    </script>
+
+  <script>
+    /* Kategori dropdown */
+    (function () {
+      var toggle = document.querySelector('.nav__dropdown-toggle');
+      var menu   = toggle && document.querySelector('.nav__dropdown-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open', !open);
+      });
+      document.addEventListener('click', function (e) {
+        if (!toggle.closest('.nav__dropdown').contains(e.target)) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

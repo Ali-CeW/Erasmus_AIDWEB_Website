@@ -1,0 +1,579 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-01 17:02+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: .\config\settings.py:111
+msgid "English"
+msgstr "İngilizce"
+
+#: .\config\settings.py:112
+msgid "Turkish"
+msgstr "Türkçe"
+
+#: .\config\settings.py:113
+msgid "Dutch"
+msgstr "Felemenkçe"
+
+#: .\html\about.html:472 .\html\about.html:547 .\html\aioner.html:402
+#: .\html\aioner.html:446 .\html\automation.html:456 .\html\automation.html:508
+#: .\html\code.html:553 .\html\code.html:617 .\html\content.html:477
+#: .\html\content.html:533 .\html\design.html:625 .\html\design.html:701
+#: .\html\index.html:1159 .\html\index.html:1260 .\html\marketing.html:458
+#: .\html\marketing.html:511 .\html\tool.html:306 .\html\tool.html:367
+#: .\html\tools.html:345 .\html\tools.html:396 .\html\visual.html:469
+#: .\html\visual.html:534
+msgid "Home"
+msgstr "Ana Sayfa"
+
+#: .\html\about.html:473 .\html\about.html:549 .\html\aioner.html:403
+#: .\html\aioner.html:448 .\html\automation.html:457 .\html\automation.html:510
+#: .\html\code.html:554 .\html\code.html:619 .\html\content.html:478
+#: .\html\content.html:535 .\html\design.html:626 .\html\design.html:703
+#: .\html\index.html:1160 .\html\index.html:1262 .\html\marketing.html:459
+#: .\html\marketing.html:513 .\html\tool.html:307 .\html\tool.html:369
+#: .\html\tools.html:346 .\html\tools.html:398 .\html\visual.html:470
+#: .\html\visual.html:536
+msgid "About"
+msgstr "Hakkımızda"
+
+#: .\html\about.html:474 .\html\about.html:548 .\html\about.html:555
+#: .\html\aioner.html:404 .\html\aioner.html:447 .\html\aioner.html:454
+#: .\html\automation.html:458 .\html\automation.html:509
+#: .\html\automation.html:516 .\html\code.html:555 .\html\code.html:618
+#: .\html\content.html:479 .\html\content.html:534 .\html\content.html:541
+#: .\html\design.html:627 .\html\design.html:702 .\html\design.html:709
+#: .\html\index.html:1161 .\html\index.html:1261 .\html\index.html:1268
+#: .\html\marketing.html:460 .\html\marketing.html:512
+#: .\html\marketing.html:519 .\html\tool.html:308 .\html\tool.html:368
+#: .\html\tool.html:373 .\html\tools.html:347 .\html\tools.html:397
+#: .\html\tools.html:404 .\html\visual.html:471 .\html\visual.html:535
+#: .\html\visual.html:542
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: .\html\about.html:475 .\html\aioner.html:405 .\html\automation.html:459
+#: .\html\code.html:556 .\html\content.html:480 .\html\design.html:628
+#: .\html\index.html:1162 .\html\marketing.html:461 .\html\tools.html:348
+#: .\html\visual.html:472
+msgid "Recommender"
+msgstr "Önerici"
+
+#: .\html\about.html:476 .\html\about.html:550 .\html\about.html:567
+#: .\html\aioner.html:406 .\html\aioner.html:449 .\html\aioner.html:466
+#: .\html\automation.html:460 .\html\automation.html:511
+#: .\html\automation.html:528 .\html\code.html:557 .\html\code.html:620
+#: .\html\content.html:481 .\html\content.html:536 .\html\content.html:553
+#: .\html\design.html:629 .\html\design.html:704 .\html\design.html:721
+#: .\html\index.html:1163 .\html\index.html:1263 .\html\index.html:1280
+#: .\html\marketing.html:462 .\html\marketing.html:514
+#: .\html\marketing.html:531 .\html\tool.html:309 .\html\tool.html:384
+#: .\html\tools.html:349 .\html\tools.html:399 .\html\tools.html:416
+#: .\html\visual.html:473 .\html\visual.html:537 .\html\visual.html:554
+msgid "Contact"
+msgstr "İletişim"
+
+#: .\html\about.html:481
+msgid "About AIDWEB"
+msgstr "AIDWEB Hakkında"
+
+#: .\html\about.html:482
+msgid "AIDWEB intro video"
+msgstr "AIDWEB tanıtım videosu"
+
+#: .\html\about.html:483
+msgid "Play intro video"
+msgstr "Tanıtım videosunu oynat"
+
+#: .\html\about.html:487
+msgid "AIDWEB overview slider"
+msgstr "AIDWEB genel bakış kaydırıcısı"
+
+#: .\html\about.html:489
+msgid "AIDWEB overview"
+msgstr "AIDWEB genel bakış"
+
+#: .\html\about.html:492
+msgid ""
+"AIDWEB is a platform designed to help individuals, creators, and businesses "
+"discover the best AI tools available today. With the rapid growth of "
+"artificial intelligence, finding the right tools for your needs can be "
+"overwhelming. AIDWEB simplifies that process by organizing powerful AI "
+"solutions into clear and accessible categories."
+msgstr ""
+"AIDWEB, bireylerin, üreticilerin ve işletmelerin bugün mevcut olan en iyi "
+"yapay zeka araçlarını keşfetmelerine yardımcı olmak için tasarlanmış bir "
+"platformdur. Yapay zekanın hızlı büyümesiyle birlikte, ihtiyaçlarınıza en "
+"uygun araçları bulmak bunaltıcı olabilir. AIDWEB, güçlü yapay zeka "
+"çözümlerini anlaşılır ve erişilebilir kategoriler altında düzenleyerek bu "
+"süreci basitleştirir."
+
+#: .\html\about.html:495
+msgid ""
+"We carefully select and present AI tools based on their usefulness, "
+"innovation, and ease of use. Each category is structured to help you quickly "
+"find what you need without wasting time searching across multiple platforms. "
+"AIDWEB is built for everyone, from beginners exploring AI for the first time "
+"to professionals looking to enhance their workflow with advanced tools."
+msgstr ""
+"Yapay zeka araçlarını fayda, yenilikçilik ve kullanım kolaylığına dayalı "
+"olarak özenle seçiyor ve sunuyoruz. Her kategori, birden fazla platformda "
+"arama yaparak zaman kaybetmeden ihtiyacınız olanı hızla bulmanıza yardımcı "
+"olacak şekilde yapılandırılmıştır. AIDWEB, yapay zekayı ilk kez keşfeden "
+"yeni başlayanlardan ileri düzey araçlarla iş akışlarını geliştirmek isteyen "
+"profesyonellere kadar herkes için oluşturulmuştur."
+
+#: .\html\about.html:498
+msgid ""
+"Our goal is to make AI easy to understand and practical to use. Whether you "
+"are looking for tools to design websites, generate content, create visuals, "
+"or improve productivity, AIDWEB brings everything together in one place."
+msgstr ""
+"Amacımız, yapay zekayı anlaşılması kolay ve pratik bir şekilde "
+"kullanılabilir hale getirmektir. İster web sitesi tasarımı, ister içerik "
+"oluşturma, ister görsel tasarımlar yapma veya üretkenliği artırma araçları "
+"arıyor olun, AIDWEB her şeyi tek bir yerde toplar."
+
+#: .\html\about.html:501
+msgid "About slider controls"
+msgstr "Hakkında kaydırıcı kontrolleri"
+
+#: .\html\about.html:503
+msgid "Previous slide"
+msgstr "Önceki slayt"
+
+#: .\html\about.html:504
+msgid "Next slide"
+msgstr "Sonraki slayt"
+
+#: .\html\about.html:505
+msgid "Carousel pages"
+msgstr "Döngü sayfaları"
+
+#: .\html\about.html:506
+msgid "Go to slide 1"
+msgstr "1. slayda git"
+
+#: .\html\about.html:507
+msgid "Go to slide 2"
+msgstr "2. slayda git"
+
+#: .\html\about.html:508
+msgid "Go to slide 3"
+msgstr "3. slayda git"
+
+#: .\html\about.html:518
+msgid "What you will find on AIDWEB"
+msgstr "AIDWEB'de neler bulacaksınız"
+
+#: .\html\about.html:520
+msgid "Curated AI tools across multiple categories."
+msgstr "Birden fazla kategoriye yayılan seçilmiş yapay zeka araçları."
+
+#: .\html\about.html:521
+msgid "Clear descriptions and use cases."
+msgstr "Net açıklamalar ve kullanım senaryoları."
+
+#: .\html\about.html:522
+msgid "Easy navigation to the right tool fast."
+msgstr "Doğru araca hızlı ve kolay geçiş."
+
+#: .\html\about.html:523
+msgid "Resources to help you build, design, and create with AI."
+msgstr ""
+"Yapay zeka ile inşa etmenize, tasarlamanıza ve oluşturmanıza yardımcı olacak "
+"kaynaklar."
+
+#: .\html\about.html:530
+msgid "Why AIDWEB"
+msgstr "Neden AIDWEB"
+
+#: .\html\about.html:531
+msgid ""
+"Because AI should work for you, not confuse you. AIDWEB helps you discover "
+"the right tools so you can focus on creating, building, and growing."
+msgstr ""
+"Çünkü yapay zeka kafanızı karıştırmamalı, sizin için çalışmalıdır. AIDWEB, "
+"oluşturmaya, inşa etmeye ve büyümeye odaklanabilmeniz için doğru araçları "
+"keşfetmenize yardımcı olur."
+
+#: .\html\about.html:545 .\html\aioner.html:444 .\html\automation.html:506
+#: .\html\content.html:531 .\html\design.html:699 .\html\index.html:1258
+#: .\html\marketing.html:509 .\html\tool.html:365 .\html\tools.html:394
+#: .\html\visual.html:532
+msgid "Navigate"
+msgstr "Gezinme"
+
+#: .\html\about.html:557 .\html\aioner.html:456 .\html\automation.html:518
+#: .\html\code.html:627 .\html\content.html:543 .\html\design.html:711
+#: .\html\index.html:1270 .\html\marketing.html:521 .\html\tool.html:375
+#: .\html\tools.html:406 .\html\visual.html:544
+msgid "Design"
+msgstr "Tasarım"
+
+#: .\html\about.html:558 .\html\aioner.html:457 .\html\automation.html:519
+#: .\html\code.html:628 .\html\content.html:544 .\html\design.html:712
+#: .\html\index.html:1271 .\html\marketing.html:522 .\html\tool.html:376
+#: .\html\tools.html:407 .\html\visual.html:545
+msgid "Content"
+msgstr "İçerik"
+
+#: .\html\about.html:559 .\html\aioner.html:458 .\html\automation.html:520
+#: .\html\code.html:629 .\html\content.html:545 .\html\design.html:713
+#: .\html\index.html:1272 .\html\marketing.html:523 .\html\tool.html:377
+#: .\html\tools.html:408 .\html\visual.html:546
+msgid "Visual"
+msgstr "Görsel"
+
+#: .\html\about.html:560 .\html\aioner.html:459 .\html\automation.html:521
+#: .\html\code.html:630 .\html\content.html:546 .\html\design.html:714
+#: .\html\index.html:1273 .\html\marketing.html:524 .\html\tool.html:378
+#: .\html\tools.html:409 .\html\visual.html:547
+msgid "Code"
+msgstr "Kod"
+
+#: .\html\about.html:561 .\html\aioner.html:460 .\html\automation.html:522
+#: .\html\code.html:631 .\html\content.html:547 .\html\design.html:715
+#: .\html\index.html:1274 .\html\marketing.html:525 .\html\tool.html:379
+#: .\html\tools.html:410 .\html\visual.html:548
+msgid "Automation"
+msgstr "Otomasyon"
+
+#: .\html\about.html:562 .\html\aioner.html:461 .\html\automation.html:523
+#: .\html\code.html:632 .\html\content.html:548 .\html\design.html:716
+#: .\html\index.html:1275 .\html\marketing.html:526 .\html\tool.html:380
+#: .\html\tools.html:411 .\html\visual.html:549
+msgid "Marketing"
+msgstr "Pazarlama"
+
+#: .\html\about.html:576 .\html\aioner.html:475 .\html\automation.html:537
+#: .\html\code.html:646 .\html\content.html:562 .\html\design.html:730
+#: .\html\index.html:1288 .\html\marketing.html:540 .\html\tool.html:392
+#: .\html\tools.html:425 .\html\visual.html:563
+msgid "All rights reserved."
+msgstr "Tüm hakları saklıdır."
+
+#: .\html\aioner.html:410
+msgid "Find tools fast"
+msgstr "Araçları hızlı bul"
+
+#: .\html\aioner.html:416
+msgid "Search tools or categories"
+msgstr "Araçları veya kategorileri arayın"
+
+#: .\html\aioner.html:417
+msgid "GO"
+msgstr "GİT"
+
+#: .\html\aioner.html:419 .\html\index.html:1179
+msgid "Quick links"
+msgstr "Hızlı bağlantılar"
+
+#: .\html\aioner.html:420 .\html\design.html:636 .\html\index.html:1180
+msgid "Design Tools"
+msgstr "Tasarım Araçları"
+
+#: .\html\aioner.html:421 .\html\content.html:488 .\html\index.html:1181
+msgid "Content Tools"
+msgstr "İçerik Araçları"
+
+#: .\html\aioner.html:422 .\html\index.html:1182 .\html\visual.html:480
+msgid "Visual Tools"
+msgstr "Görsel Araçlar"
+
+#: .\html\aioner.html:423 .\html\code.html:564 .\html\index.html:1183
+msgid "Code Tools"
+msgstr "Kod Araçları"
+
+#: .\html\aioner.html:424 .\html\automation.html:467 .\html\index.html:1184
+msgid "Automation Tools"
+msgstr "Otomasyon Araçları"
+
+#: .\html\aioner.html:425 .\html\index.html:1185 .\html\marketing.html:469
+msgid "Marketing Tools"
+msgstr "Pazarlama Araçları"
+
+#: .\html\automation.html:465
+msgid "Automation tools overview"
+msgstr "Otomasyon araçlarına genel bakış"
+
+#: .\html\automation.html:468
+msgid ""
+"Automation tools connect apps, trigger repeatable tasks, and reduce manual "
+"work. They are useful for building reliable workflows across teams and "
+"systems."
+msgstr ""
+"Otomasyon araçları uygulamaları birbirine bağlar, tekrarlanabilir görevleri "
+"tetikler ve manuel çalışmayı azaltır. Ekipler ve sistemler genelinde "
+"güvenilir iş akışları oluşturmak için kullanışlıdır."
+
+#: .\html\automation.html:473 .\html\code.html:571 .\html\content.html:494
+#: .\html\design.html:643 .\html\marketing.html:475 .\html\visual.html:486
+msgid "SHORT<br>EXPLANATION"
+msgstr "KISA<br>AÇIKLAMA"
+
+#: .\html\automation.html:474
+msgid ""
+"Automation tools are used to connect apps, trigger repeatable tasks, and "
+"reduce manual work during website projects. They help teams move information "
+"between services, organize workflows, and complete routine actions faster. "
+"These tools are important because they save time, reduce mistakes, and make "
+"production processes easier to repeat."
+msgstr ""
+"Otomasyon araçları, web sitesi projelerinde uygulamaları birbirine bağlamak, "
+"tekrarlanabilir görevleri tetiklemek ve manuel çalışmayı azaltmak için "
+"kullanılır. Ekiplerin hizmetler arasında bilgi taşımasına, iş akışlarını "
+"düzenlemesine ve rutin eylemleri daha hızlı tamamlamasına yardımcı olurlar. "
+"Bu araçlar zaman kazandırdıkları, hataları azalttıkları ve üretim "
+"süreçlerini daha kolay tekrarlanabilir hale getirdikleri için önemlidir."
+
+#: .\html\code.html:565
+msgid ""
+"These tools assist in writing and improving website code. They are useful "
+"for developers who want more control and customization."
+msgstr ""
+"Bu araçlar web sitesi kodu yazmaya ve geliştirmeye yardımcı olur. Daha fazla "
+"kontrol ve özelleştirme isteyen geliştiriciler için kullanışlıdır."
+
+#: .\html\code.html:572
+msgid ""
+"Code tools are used to write, edit, and manage the code that builds a "
+"website. They help developers create structure, style, and functionality "
+"using programming languages like HTML, CSS, and JavaScript. These tools are "
+"important because clean and efficient code ensures websites work properly "
+"and load quickly. Well-written code makes websites more reliable and easier "
+"to maintain. They are widely used during the development and testing stages "
+"of web development."
+msgstr ""
+"Kod araçları, bir web sitesini oluşturan kodları yazmak, düzenlemek ve "
+"yönetmek için kullanılır. Geliştiricilerin HTML, CSS ve JavaScript gibi "
+"programlama dilleri kullanarak yapı, stil ve işlevsellik oluşturmasına "
+"yardımcı olurlar. Bu araçlar önemlidir çünkü temiz ve verimli kod, web "
+"sitelerinin düzgün çalışmasını ve hızlı yüklenmesini sağlar. İyi yazılmış "
+"kod, web sitelerini daha güvenilir ve bakımı daha kolay hale getirir. Web "
+"geliştirmenin geliştirme ve test aşamalarında yaygın olarak kullanılırlar."
+
+#: .\html\content.html:489
+msgid ""
+"These tools help you write text for websites such as homepages, blogs, and "
+"product descriptions. They make it faster to create clear and professional "
+"content."
+msgstr ""
+"Bu araçlar, ana sayfa, bloglar ve ürün açıklamaları gibi web siteleri için "
+"metin yazmanıza yardımcı olur. Net ve profesyonel içerik oluşturmayı "
+"hızlandırırlar."
+
+#: .\html\content.html:495
+msgid ""
+"Content tools are used to create and manage the written and visual content "
+"of a website. They help users produce blog posts, product descriptions, and "
+"other types of content before and after a website is developed."
+msgstr ""
+"İçerik araçları, bir web sitesinin yazılı ve görsel içeriğini oluşturmak ve "
+"yönetmek için kullanılır. Kullanıcıların bir web sitesini geliştirmeden önce "
+"ve sonra blog yazıları, ürün açıklamaları ve diğer içerik türlerini "
+"üretmesine yardımcı olurlar."
+
+#: .\html\content.html:496
+msgid ""
+"These tools are important because high-quality content improves "
+"communication and keeps visitors engaged. Clear and relevant content makes "
+"websites more informative and easier to understand. They are widely used "
+"throughout the content creation and marketing process."
+msgstr ""
+"Bu araçlar önemlidir çünkü yüksek kaliteli içerik iletişimi geliştirir ve "
+"ziyaretçilerin ilgisini canlı tutar. Açık ve ilgili içerik web sitelerini "
+"daha bilgilendirici ve anlaşılır kılar. İçerik oluşturma ve pazarlama "
+"sürecinde yaygın olarak kullanılırlar."
+
+#: .\html\design.html:637
+msgid ""
+"Discover the best AI-powered design tools to elevate your creativity and "
+"streamline your workflow."
+msgstr ""
+"Yaratıcılığınızı artırmak ve iş akışınızı kolaylaştırmak için yapay zeka "
+"destekli en iyi tasarım araçlarını keşfedin."
+
+#: .\html\design.html:688
+msgid "INTERFACE<br>WITH IMPACT"
+msgstr "ETKİLİ<br>ARAYÜZ"
+
+#: .\html\index.html:1176
+msgid "Search AI tools or categories"
+msgstr "Yapay zeka araçları veya kategorileri arayın"
+
+#: .\html\index.html:1177
+msgid "Search"
+msgstr "Ara"
+
+#: .\html\index.html:1200
+msgid "About the"
+msgstr "Websitesi"
+
+#: .\html\index.html:1203
+msgid "Website"
+msgstr "Hakkında"
+
+#: .\html\index.html:1207
+msgid "More Here"
+msgstr "Daha Fazlası Burada"
+
+#: .\html\index.html:1214
+msgid "Trending"
+msgstr "Popüler"
+
+#: .\html\index.html:1215
+msgid "Tools"
+msgstr "Araçlar"
+
+#: .\html\marketing.html:467
+msgid "Marketing tools overview"
+msgstr "Pazarlama araçlarına genel bakış"
+
+#: .\html\marketing.html:470
+msgid ""
+"Marketing tools help teams write campaigns, manage funnels, and create "
+"content that reaches the right audience faster."
+msgstr ""
+"Pazarlama araçları ekiplerin kampanyalar yazmasına, hunileri yönetmesine ve "
+"doğru kitleye daha hızlı ulaşan içerikler oluşturmasına yardımcı olur."
+
+#: .\html\marketing.html:476
+msgid ""
+"Marketing tools can be very powerful for growing a brand, reaching new "
+"audiences, and improving customer engagement, but they should not be used "
+"without strategy or review. Automated campaigns, analytics, and content "
+"generation still need human oversight to ensure the messaging is accurate, "
+"relevant, and aligned with the brand's identity. Without proper control, "
+"marketing output can become inconsistent or ineffective."
+msgstr ""
+"Pazarlama araçları bir markayı büyütmek, yeni kitlelere ulaşmak ve müşteri "
+"katılımını artırmak için çok güçlü olabilir; ancak strateji veya inceleme "
+"olmadan kullanılmamalıdır. Otomatik kampanyalar, analizler ve içerik "
+"üretimi, mesajların doğru, alakalı ve markanın kimliğiyle uyumlu olmasını "
+"sağlamak için hâlâ insan gözetimi gerektirir. Uygun kontrol olmadan "
+"pazarlama çıktıları tutarsız veya etkisiz hale gelebilir."
+
+#: .\html\marketing.html:477
+msgid ""
+"It is also very important to choose marketing tools based on your goals and "
+"audience. A small business focused on local customers will need different "
+"tools than a global e-commerce brand or a SaaS company. Well-used marketing "
+"tools not only help attract visitors but also improve conversions, build "
+"trust, and strengthen long-term customer relationships."
+msgstr ""
+"Hedeflerinize ve kitlenize göre pazarlama araçları seçmek de çok önemlidir. "
+"Yerel müşterilere odaklanan küçük bir işletme, küresel bir e-ticaret markası "
+"veya SaaS şirketinden farklı araçlara ihtiyaç duyacaktır. İyi kullanılan "
+"pazarlama araçları yalnızca ziyaretçi çekmeye yardımcı olmakla kalmaz, aynı "
+"zamanda dönüşümleri artırır, güven oluşturur ve uzun vadeli müşteri "
+"ilişkilerini güçlendirir."
+
+#: .\html\tool.html:314
+msgid "BACK"
+msgstr "GERİ"
+
+#: .\html\tool.html:323
+msgid "TOOL"
+msgstr "ARAÇ"
+
+#: .\html\tool.html:324
+msgid "TUTORIAL"
+msgstr "EĞİTİM"
+
+#: .\html\tool.html:336
+msgid "ABOUT"
+msgstr "HAKKINDA"
+
+#: .\html\tool.html:336
+msgid "THE TOOL"
+msgstr "ARAÇ"
+
+#: .\html\tool.html:339
+msgid ""
+"This tool helps you work smarter and faster using artificial intelligence."
+msgstr ""
+"Bu araç, yapay zeka kullanarak daha akıllı ve hızlı çalışmanıza yardımcı "
+"olur."
+
+#: .\html\tools.html:355
+msgid "THE WEBSITE ABOUT MAKING WEBSITES"
+msgstr "WEB SİTELERİ YAPMA HAKKINDA WEB SİTESİ"
+
+#: .\html\tools.html:359
+msgid "TOOLS CATEGORIES AND MORE"
+msgstr "ARAÇ KATEGORİLERİ VE DAHA FAZLASI"
+
+#: .\html\tools.html:359
+msgid "HERE"
+msgstr "BURADA"
+
+#: .\html\tools.html:363
+msgid "ABOUT THE WEBSITE"
+msgstr "WEB SİTESİ HAKKINDA"
+
+#: .\html\tools.html:365
+msgid ""
+"AIDWEB is your guide to the world of AI tools. We organize and showcase the "
+"best tools for design, coding, content, visual production, automation, and "
+"marketing so you can build websites faster, smarter, and more efficiently."
+msgstr ""
+"AIDWEB, yapay zeka araçları dünyasında rehberinizdir. Tasarım, kodlama, "
+"içerik, görsel üretim, otomasyon ve pazarlama için en iyi araçları "
+"düzenleyip sunuyoruz; böylece web sitelerini daha hızlı, daha akıllı ve daha "
+"verimli bir şekilde oluşturabilirsiniz."
+
+#: .\html\tools.html:371
+msgid "FASTER SMARTER MORE EFFICIENT"
+msgstr "DAHA HIZLI DAHA AKILLI DAHA VERİMLİ"
+
+#: .\html\tools.html:375
+msgid "TRENDING TOOLS"
+msgstr "POPÜLER ARAÇLAR"
+
+#: .\html\visual.html:481
+msgid ""
+"These tools are used to create or edit images and graphics for websites. "
+"They improve the visual appearance and make websites more attractive."
+msgstr ""
+"Bu araçlar web siteleri için resim ve grafikler oluşturmak veya düzenlemek "
+"için kullanılır. Görsel görünümü iyileştirir ve web sitelerini daha çekici "
+"hale getirirler."
+
+#: .\html\visual.html:487
+msgid ""
+"Visual tools are used to create graphics, images, and other visual elements "
+"for a website. They help designers produce logos, illustrations, and visual "
+"content that enhance the overall look of a site."
+msgstr ""
+"Görsel araçlar, bir web sitesi için grafikler, resimler ve diğer görsel "
+"öğeler oluşturmak için kullanılır. Tasarımcıların sitenin genel görünümünü "
+"iyileştiren logolar, illüstrasyonlar ve görsel içerikler oluşturmasına "
+"yardımcı olurlar."
+
+#: .\html\visual.html:488
+msgid ""
+"These tools are important because strong visuals attract attention and "
+"improve user engagement. Clear and appealing images make websites more "
+"attractive and easier to understand. They are widely used during the design "
+"and content creation stages of web development."
+msgstr ""
+"Bu araçlar önemlidir çünkü güçlü görseller dikkat çeker ve kullanıcı "
+"etkileşimini artırır. Net ve çekici resimler web sitelerini daha çekici ve "
+"anlaşılır kılar. Web geliştirmenin tasarım ve içerik oluşturma aşamalarında "
+"yaygın olarak kullanılırlar."

@@ -1,0 +1,477 @@
+{% load static i18n %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools - AIDWEB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --u: calc(100vw / 1728);
+            --paper: #efefef;
+            --soft-paper: #faf4f4;
+            --red: #ff1a00;
+            --black: #000;
+            --ink: #000;
+            --bebas: "Bebas Neue", "Arimo", Arial, sans-serif;
+        }
+
+        * { box-sizing: border-box; }
+
+        html, body {
+            margin: 0;
+            width: 100%;
+            min-height: 100%;
+            overflow-x: hidden;
+            background: var(--paper);
+            font-family: "Arimo", Arial, Helvetica, sans-serif;
+        }
+
+        .site-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 44px;
+            padding: 0 clamp(16px, 4vw, 56px);
+            background: #f2eef0;
+            text-transform: uppercase;
+        }
+
+        .brand {
+            color: var(--red);
+            text-decoration: none;
+            font-size: clamp(20px, 2vw, 30px);
+            font-weight: 700;
+        }
+
+        .nav {
+            display: flex;
+            gap: clamp(14px, 4.8vw, 84px);
+            font-size: clamp(9px, 1.05vw, 16px);
+            font-weight: 700;
+        }
+
+        .nav a { color: #000; text-decoration: none; }
+
+        .hero {
+            position: relative;
+            min-height: clamp(240px, 34vw, 480px);
+            display: grid;
+            place-items: center;
+            text-align: center;
+            overflow: hidden;
+            padding: clamp(24px, 4vw, 60px) 20px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            left: -9%;
+            top: -22%;
+            width: clamp(240px, 34vw, 460px);
+            height: clamp(260px, 39vw, 520px);
+            border-radius: 120px 120px 0 0;
+            background: #d0d0d0;
+        }
+
+        .hero h1 {
+            margin: 0;
+            color: var(--red);
+            font-family: "Bebas Neue", "Arimo", Arial, sans-serif;
+            font-size: clamp(44px, 7vw, 106px);
+            line-height: .9;
+            text-transform: uppercase;
+            max-width: min(94vw, 1100px);
+        }
+
+        .band {
+            background: #000;
+            color: #fff;
+            text-align: center;
+            padding: clamp(24px, 4vw, 60px) 16px;
+        }
+
+        .band h2 {
+            margin: 0;
+            font-family: "Bebas Neue", "Arimo", Arial, sans-serif;
+            font-size: clamp(56px, 10vw, 180px);
+            line-height: .86;
+            text-transform: uppercase;
+            letter-spacing: 0;
+        }
+
+        .band strong { color: var(--red); }
+
+        .band__here {
+            color: var(--red);
+            text-decoration: none;
+        }
+
+        .section {
+            width: min(1120px, 92vw);
+            margin: 0 auto;
+        }
+
+        .about {
+            margin-top: clamp(26px, 6vw, 80px);
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: clamp(14px, 2.5vw, 32px);
+            align-items: stretch;
+        }
+
+        .about h3 {
+            margin: 0;
+            color: var(--red);
+            font-family: "Bebas Neue", "Arimo", Arial, sans-serif;
+            font-size: clamp(56px, 9.8vw, 164px);
+            line-height: .86;
+            text-transform: uppercase;
+        }
+
+        .about-copy {
+            background: var(--red);
+            border-radius: 0 0 220px 220px;
+            color: #fff;
+            padding: clamp(20px, 3vw, 36px);
+            font-size: clamp(18px, 2vw, 32px);
+            line-height: 1.28;
+        }
+
+        .efficiency {
+            margin-top: clamp(36px, 7vw, 94px);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: clamp(12px, 2vw, 26px);
+        }
+
+        .efficiency img {
+            width: min(100%, 480px);
+            height: auto;
+            display: block;
+        }
+
+        .efficiency h3 {
+            margin: 0;
+            color: var(--red);
+            text-align: center;
+            font-family: "Bebas Neue", "Arimo", Arial, sans-serif;
+            font-size: clamp(64px, 9.8vw, 170px);
+            line-height: .86;
+            text-transform: uppercase;
+        }
+
+        .trending {
+            margin-top: clamp(42px, 8vw, 106px);
+        }
+
+        .trending h3 {
+            margin: 0 0 clamp(14px, 2vw, 28px);
+            color: var(--red);
+            text-align: center;
+            font-family: "Bebas Neue", "Arimo", Arial, sans-serif;
+            font-size: clamp(58px, 9.2vw, 162px);
+            line-height: .9;
+            text-transform: uppercase;
+        }
+
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(120px, 1fr));
+            gap: clamp(18px, 2.4vw, 30px);
+            align-items: start;
+        }
+
+        .tool-card {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background: #000;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+        }
+
+        .tool-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .tool-label {
+            position: absolute;
+            left: clamp(8px, 1.4vw, 18px);
+            bottom: clamp(8px, 1.2vw, 16px);
+            z-index: 2;
+            display: inline-flex;
+            align-items: center;
+            max-width: calc(100% - 24px);
+            min-height: clamp(24px, 2.6vw, 36px);
+            padding: 0 clamp(8px, 1vw, 14px);
+            background: rgba(239, 239, 239, 0.92);
+            color: #111;
+            font-size: clamp(10px, 1vw, 16px);
+            font-weight: 700;
+            line-height: 1;
+            text-transform: uppercase;
+        }
+
+        .footer {
+            position: relative;
+            margin-top: calc(120 * var(--u));
+            background: var(--paper);
+            overflow: hidden;
+            color: #111;
+        }
+
+        .footer__inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: clamp(18px, 4vw, 48px);
+            padding: calc(60 * var(--u)) calc(120 * var(--u));
+            align-items: start;
+        }
+
+        .footer__logo {
+            color: var(--red);
+            font-family: var(--bebas);
+            font-size: calc(26 * var(--u));
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+
+        .footer__heading {
+            color: var(--red);
+            font-weight: 400;
+            font-size: calc(18 * var(--u));
+            margin-bottom: calc(8 * var(--u));
+            text-transform: uppercase;
+        }
+
+                .footer__list a {
+                    display: block;
+                    color: #555;
+                    text-decoration: none;
+                    margin: calc(6 * var(--u)) 0;
+                    font-size: calc(15 * var(--u));
+                    font-weight: 400;
+                }
+
+                .footer__contact p {
+                    margin: calc(6 * var(--u)) 0;
+                    color: #555;
+                    font-size: calc(14 * var(--u));
+                    font-weight: 400;
+                }
+
+        .footer__bottom {
+            border-top: 1px solid #e9e9e9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: calc(18 * var(--u)) calc(120 * var(--u));
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .footer__legal {
+            color: #666;
+            font-size: calc(13 * var(--u));
+        }
+
+        .footer__certs {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer__certs img {
+            height: calc(32 * var(--u));
+            display: block;
+        }
+
+        @media (max-width: 980px) {
+            .about { grid-template-columns: 1fr; }
+            .efficiency { grid-template-columns: 1fr; }
+            .tool-grid { grid-template-columns: 1fr; }
+
+            .footer {
+                margin-top: 34px;
+            }
+
+            .footer__inner {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+                padding: 28px 24px;
+            }
+
+            .footer__logo {
+                font-size: 18px;
+            }
+
+            .footer__heading {
+                font-size: 10px;
+            }
+
+            .footer__list a,
+            .footer__contact p {
+                font-size: 9px;
+            }
+
+            .footer__bottom {
+                padding: 14px 24px;
+            }
+
+            .footer__legal {
+                font-size: 8px;
+            }
+
+            .footer__certs img {
+                height: 18px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="{% static 'responsive.css' %}">
+    <script src="{% static 'site.js' %}" defer></script>
+</head>
+<body class="lang-{{ LANG }}">
+    <header class="site-header">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="brand">
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="index.html">{% trans "Home" %}</a>
+            <a href="about.html">{% trans "About" %}</a>
+            <div class="nav__dropdown">
+          <button class="nav__dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+            {% trans "Categories" %} <span class="nav__dropdown-arrow" aria-hidden="true">&#9660;</span>
+          </button>
+          <ul class="nav__dropdown-menu" role="list">
+            <li><a href="design.html">{% trans "Design" %}</a></li>
+            <li><a href="content.html">{% trans "Content" %}</a></li>
+            <li><a href="visual.html">{% trans "Visual" %}</a></li>
+            <li><a href="code.html">{% trans "Code" %}</a></li>
+            <li><a href="automation.html">{% trans "Automation" %}</a></li>
+            <li><a href="marketing.html">{% trans "Marketing" %}</a></li>
+          </ul>
+        </div>
+            <a href="aioner.html">{% trans "Recommender" %}</a>
+            <a href="#contact">{% trans "Contact" %}</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>{% trans "THE WEBSITE ABOUT MAKING WEBSITES" %}</h1>
+        </section>
+
+        <section class="band">
+            <h2>{% trans "TOOLS CATEGORIES AND MORE" %} <a class="band__here" href="design.html">{% trans "HERE" %}</a></h2>
+        </section>
+
+        <section class="section about" id="about">
+            <h3>{% trans "ABOUT THE WEBSITE" %}</h3>
+            <div class="about-copy">
+                {% trans "AIDWEB is your guide to the world of AI tools. We organize and showcase the best tools for design, coding, content, visual production, automation, and marketing so you can build websites faster, smarter, and more efficiently." %}
+            </div>
+        </section>
+
+        <section class="section efficiency">
+            <img src="{% get_static_prefix %}images/{{ LANG }}/tools_cat_and_more.png" alt="Brain illustration">
+            <h3>{% trans "FASTER SMARTER MORE EFFICIENT" %}</h3>
+        </section>
+
+        <section class="section trending">
+            <h3>{% trans "TRENDING TOOLS" %}</h3>
+            <div class="tool-grid">
+                <a class="tool-card" href="design.html"><img src="{% get_static_prefix %}images/{{ LANG }}/figma.png" alt="Figma"></a>
+                <a class="tool-card" href="visual.html"><img src="{% get_static_prefix %}images/{{ LANG }}/dalle-1.png" alt="DALL-E"></a>
+                <a class="tool-card" href="content.html"><img src="{% get_static_prefix %}images/{{ LANG }}/chatgpt_logo.png" alt="ChatGPT"></a>
+                <a class="tool-card" href="code.html"><img src="{% get_static_prefix %}images/{{ LANG }}/code/copilot-1.png" alt="GitHub Copilot"></a>
+                <a class="tool-card" href="automation.html"><img src="{% static 'template/automation_tools.png' %}" alt="Automation tools"></a>
+                <a class="tool-card" href="marketing.html"><img src="{% static 'template/marketing_tools.png' %}" alt="Marketing tools"></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="footer__inner">
+            <div class="footer__col">
+                <div class="footer__logo">LOGO</div>
+            </div>
+
+            <div class="footer__col">
+                <div class="footer__heading">{% trans "Navigate" %}</div>
+                <div class="footer__list">
+                    <a href="index.html">{% trans "Home" %}</a>
+                    <a href="design.html">{% trans "Categories" %}</a>
+                    <a href="about.html">{% trans "About" %}</a>
+                    <a href="#contact">{% trans "Contact" %}</a>
+                </div>
+            </div>
+
+            <div class="footer__col">
+                <div class="footer__heading">{% trans "Categories" %}</div>
+                <div class="footer__list">
+                    <a href="design.html">{% trans "Design" %}</a>
+                    <a href="content.html">{% trans "Content" %}</a>
+                    <a href="visual.html">{% trans "Visual" %}</a>
+                    <a href="code.html">{% trans "Code" %}</a>
+                    <a href="automation.html">{% trans "Automation" %}</a>
+                    <a href="marketing.html">{% trans "Marketing" %}</a>
+                </div>
+            </div>
+
+            <div class="footer__col footer__contact">
+                <div class="footer__heading">{% trans "Contact" %}</div>
+                <div class="footer__list">
+                    <p>De Wijmpers</p>
+                    <p>Karşıyaka Zeki Şairoğlu</p>
+                    <p>VET Anatolian High School</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="footer__legal">© <span id="year"></span> Aidweb. {% trans "All rights reserved." %}</div>
+            <div class="footer__certs">
+                <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_logo.png" alt="Erasmus logo">
+                <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_okul_2_logo.png" alt="Partner logo">
+                <img src="{% get_static_prefix %}images/{{ LANG }}/zks_logo.png" alt="Partner logo">
+            </div>
+        </div>
+    </footer>
+    <script>
+        const yearEl = document.getElementById('year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+    </script>
+
+  <script>
+    /* Kategori dropdown */
+    (function () {
+      var toggle = document.querySelector('.nav__dropdown-toggle');
+      var menu   = toggle && document.querySelector('.nav__dropdown-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open', !open);
+      });
+      document.addEventListener('click', function (e) {
+        if (!toggle.closest('.nav__dropdown').contains(e.target)) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

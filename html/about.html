@@ -1,0 +1,675 @@
+{% load static i18n %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About - AIDWEB</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Bebas+Neue&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--u: calc(100vw / 1728);
+			--red: #ff1b08;
+			--paper: #F5F5F5;
+			--soft-paper: #F5F5F5;
+			--ink: #000;
+			--display: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+			--normal: Arial, Helvetica, sans-serif;
+			--bebas: "Bebas Neue", Arial, Helvetica, sans-serif;
+			--nav-font: "Arimo", Arial, Helvetica, sans-serif;
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		html {
+			scroll-behavior: smooth;
+			background: var(--paper);
+		}
+
+		body {
+			margin: 0;
+			width: 100%;
+			min-height: 100vh;
+			overflow-x: hidden;
+			background: var(--paper);
+			color: var(--ink);
+			font-family: var(--normal);
+		}
+
+		a {
+			color: inherit;
+			text-decoration: none;
+		}
+
+		.page {
+			width: 100vw;
+			min-height: 100vh;
+			margin: 0;
+			overflow: hidden;
+			background: var(--paper);
+		}
+
+		.site-header {
+			position: sticky;
+			top: 0;
+			z-index: 30;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			height: calc(64 * var(--u));
+			padding: 0 calc(96 * var(--u));
+			background: var(--soft-paper);
+			color: var(--red);
+			font-weight: 900;
+			text-transform: uppercase;
+		}
+
+		.brand {
+			display: block;
+			height: calc(32 * var(--u));
+			width: auto;
+		}
+
+		.nav {
+			display: flex;
+			align-items: center;
+			gap: clamp(14px, 4.8vw, 84px);
+			color: var(--ink);
+			font-family: var(--nav-font);
+			font-size: clamp(10px, 1.05vw, 20px);
+			font-weight: 700;
+			line-height: 1;
+		}
+
+		.nav a:hover,
+		.footer__list a:hover {
+			color: var(--red);
+		}
+
+		.about-hero {
+			padding: calc(70 * var(--u)) calc(96 * var(--u)) calc(34 * var(--u));
+			background: var(--paper);
+		}
+
+		.about-hero__title {
+			margin: 0;
+			color: var(--red);
+			font-family: var(--bebas);
+			font-size: calc(146 * var(--u));
+			line-height: 0.85;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+		}
+
+		.about-hero__media {
+			margin-top: calc(32 * var(--u));
+			background: #d9d9d9;
+			border-radius: calc(8 * var(--u));
+			height: calc(420 * var(--u));
+			display: grid;
+			place-items: center;
+			position: relative;
+			overflow: hidden;
+		}
+
+		.play-button {
+			width: calc(72 * var(--u));
+			height: calc(72 * var(--u));
+			border-radius: 50%;
+			border: 2px solid var(--red);
+			background: transparent;
+			display: grid;
+			place-items: center;
+			cursor: pointer;
+		}
+
+		.play-button::before {
+			content: "";
+			display: block;
+			width: 0;
+			height: 0;
+			border-top: calc(11 * var(--u)) solid transparent;
+			border-bottom: calc(11 * var(--u)) solid transparent;
+			border-left: calc(18 * var(--u)) solid var(--red);
+			margin-left: calc(4 * var(--u));
+		}
+
+		.about-slider-section {
+			padding: calc(40 * var(--u)) calc(96 * var(--u)) calc(20 * var(--u));
+		}
+
+		.about-slider {
+			max-width: min(1200px, 86vw);
+		}
+
+		.about-slider__frame {
+			position: relative;
+			border-radius: clamp(8px, 1.2vw, 14px);
+			padding: clamp(16px, 2vw, 28px);
+			min-height: clamp(260px, 32vw, 360px);
+		}
+
+		.about-slider__slide {
+			display: none;
+		}
+
+		.about-slider__slide.is-active {
+			display: block;
+		}
+
+		.about-slider__image {
+			width: 100%;
+			height: auto;
+			display: block;
+		}
+
+		.carousel-controls {
+			position: relative;
+			width: 100%;
+			margin-top: calc(16 * var(--u));
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: calc(24 * var(--u));
+		}
+
+		.carousel-counter {
+			color: var(--red);
+			font-weight: 900;
+			font-size: calc(18 * var(--u));
+			letter-spacing: 0;
+		}
+
+		.arrow {
+			background: none;
+			border: 2px solid var(--red);
+			color: var(--red);
+			width: calc(56 * var(--u));
+			height: calc(56 * var(--u));
+			border-radius: calc(8 * var(--u));
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			cursor: pointer;
+			font-size: calc(28 * var(--u));
+		}
+
+		.arrow:active {
+			transform: scale(0.98);
+		}
+
+		.carousel-dots {
+			display: flex;
+			gap: calc(8 * var(--u));
+			align-items: center;
+			margin-left: calc(8 * var(--u));
+		}
+
+		.dot {
+			width: calc(12 * var(--u));
+			height: calc(12 * var(--u));
+			border-radius: 50%;
+			background: rgba(0, 0, 0, 0.12);
+			border: none;
+			cursor: pointer;
+		}
+
+		.dot.active {
+			background: var(--red);
+		}
+
+		.find-band {
+			padding: calc(24 * var(--u)) calc(96 * var(--u)) calc(48 * var(--u));
+		}
+
+		.find-band__panel {
+			position: relative;
+			width: min(980px, 86vw);
+		}
+
+		.find-band__bg {
+			width: 100%;
+			height: auto;
+			display: block;
+		}
+
+		.find-band__content {
+			position: absolute;
+			top: 50%;
+			left: clamp(22px, 4vw, 54px);
+			transform: translateY(-50%);
+			color: #fff;
+			max-width: min(560px, 70vw);
+		}
+
+		.find-band__title {
+			margin: 0 0 clamp(8px, 1.2vw, 14px);
+			font-family: var(--nav-font);
+			font-size: clamp(14px, 1.6vw, 24px);
+			text-transform: uppercase;
+		}
+
+		.find-band__list {
+			margin: 0;
+			padding-left: clamp(18px, 2vw, 28px);
+			font-size: clamp(12px, 1.3vw, 18px);
+			line-height: 1.3;
+		}
+
+		.find-band__list li {
+			margin-bottom: clamp(4px, 0.8vw, 8px);
+		}
+
+		.why {
+			padding: calc(8 * var(--u)) calc(96 * var(--u)) calc(36 * var(--u));
+		}
+
+		.why__title {
+			margin: 0 0 calc(6 * var(--u));
+			color: var(--red);
+			font-family: var(--bebas);
+			font-size: calc(128 * var(--u));
+			line-height: 0.85;
+			text-transform: uppercase;
+		}
+
+		.why__text {
+			margin: 0;
+			color: var(--red);
+			max-width: min(780px, 74vw);
+			font-size: calc(22 * var(--u));
+			line-height: 1.25;
+		}
+
+		.brand-slab {
+			padding: calc(12 * var(--u)) calc(96 * var(--u)) calc(60 * var(--u));
+		}
+
+		.brand-slab__text {
+			margin: 0;
+			color: var(--red);
+			font-family: var(--bebas);
+			font-size: clamp(84px, 20vw, 260px);
+			line-height: 0.78;
+			text-transform: uppercase;
+		}
+
+		.footer {
+			position: relative;
+			background: var(--paper);
+			overflow: hidden;
+			color: #111;
+			margin-top: calc(80 * var(--u));
+		}
+
+		.footer__inner {
+			display: grid;
+			grid-template-columns: 1fr 1fr 1fr 1fr;
+			gap: clamp(18px, 4vw, 48px);
+			padding: calc(60 * var(--u)) calc(120 * var(--u));
+			align-items: start;
+		}
+
+				.footer__logo {
+					color: var(--red);
+					font-family: var(--bebas);
+					font-size: calc(26 * var(--u));
+					font-weight: 400;
+					text-transform: uppercase;
+				}
+
+				.footer__heading {
+					color: var(--red);
+					font-weight: 400;
+					font-size: calc(18 * var(--u));
+					margin-bottom: calc(8 * var(--u));
+					text-transform: uppercase;
+				}
+
+				.footer__list a {
+					display: block;
+					color: #555;
+					text-decoration: none;
+					margin: calc(6 * var(--u)) 0;
+					font-size: calc(15 * var(--u));
+					font-weight: 400;
+				}
+
+				.footer__contact p {
+					margin: calc(6 * var(--u)) 0;
+					color: #555;
+					font-size: calc(14 * var(--u));
+					font-weight: 400;
+				}
+
+		.footer__bottom {
+			border-top: 1px solid #e9e9e9;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: calc(18 * var(--u)) calc(120 * var(--u));
+			gap: 12px;
+			flex-wrap: wrap;
+		}
+
+		.footer__legal {
+			color: #666;
+			font-size: calc(13 * var(--u));
+		}
+
+		.footer__certs {
+			display: flex;
+			align-items: center;
+			gap: 12px;
+		}
+
+		.footer__certs img {
+			height: calc(32 * var(--u));
+			display: block;
+		}
+
+		.sr-only {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			padding: 0;
+			margin: -1px;
+			overflow: hidden;
+			clip: rect(0, 0, 0, 0);
+			border: 0;
+		}
+
+		@media (max-width: 900px) {
+			:root {
+				--u: calc(100vw / 393);
+			}
+
+			.site-header {
+				height: calc(48 * var(--u));
+				padding: 0 calc(16 * var(--u));
+			}
+
+			.brand {
+				height: calc(22 * var(--u));
+			}
+
+			.nav {
+				gap: clamp(8px, 2.1vw, 16px);
+				font-size: clamp(8px, 2.4vw, 12px);
+			}
+
+			.about-hero {
+				padding: calc(28 * var(--u)) calc(16 * var(--u)) calc(18 * var(--u));
+			}
+
+			.about-hero__title {
+				font-size: calc(64 * var(--u));
+			}
+
+			.about-hero__media {
+				height: calc(180 * var(--u));
+			}
+
+			.about-slider-section,
+			.find-band,
+			.why,
+			.brand-slab {
+				padding-left: calc(16 * var(--u));
+				padding-right: calc(16 * var(--u));
+			}
+
+			.about-slider {
+				max-width: 100%;
+			}
+
+			.find-band__panel {
+				width: 100%;
+				background: var(--red);
+				border-radius: 999px;
+			}
+
+			.find-band__bg {
+				display: none;
+			}
+
+			.find-band__content {
+				position: static;
+				transform: none;
+				padding: calc(18 * var(--u)) calc(24 * var(--u));
+			}
+
+			.why__title {
+				font-size: calc(64 * var(--u));
+			}
+
+			.why__text {
+				font-size: calc(14 * var(--u));
+				max-width: 100%;
+			}
+
+			.footer__inner {
+				grid-template-columns: 1fr 1fr;
+				padding: calc(34 * var(--u)) calc(16 * var(--u));
+			}
+
+			.footer__bottom {
+				padding: calc(16 * var(--u)) calc(16 * var(--u));
+			}
+		}
+	</style>
+	<link rel="stylesheet" href="{% static 'responsive.css' %}">
+	<script src="{% static 'site.js' %}" defer></script>
+</head>
+<body class="lang-{{ LANG }}">
+	<main class="page">
+		<header class="site-header">
+			<img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="brand">
+			<nav class="nav" aria-label="Primary navigation">
+				<a href="index.html">{% trans "Home" %}</a>
+				<a href="about.html">{% trans "About" %}</a>
+				<div class="nav__dropdown">
+          <button class="nav__dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+            {% trans "Categories" %} <span class="nav__dropdown-arrow" aria-hidden="true">&#9660;</span>
+          </button>
+          <ul class="nav__dropdown-menu" role="list">
+            <li><a href="design.html">{% trans "Design" %}</a></li>
+            <li><a href="content.html">{% trans "Content" %}</a></li>
+            <li><a href="visual.html">{% trans "Visual" %}</a></li>
+            <li><a href="code.html">{% trans "Code" %}</a></li>
+            <li><a href="automation.html">{% trans "Automation" %}</a></li>
+            <li><a href="marketing.html">{% trans "Marketing" %}</a></li>
+          </ul>
+        </div>
+				<a href="aioner.html">{% trans "Recommender" %}</a>
+				<a href="#contact">{% trans "Contact" %}</a>
+			</nav>
+		</header>
+
+		<section class="about-hero" id="about" aria-labelledby="about-title">
+			<h1 class="about-hero__title" id="about-title">{% trans "About AIDWEB" %}</h1>
+			<div class="about-hero__media" aria-label="{% trans 'AIDWEB intro video' %}">
+				<button class="play-button" type="button" aria-label="{% trans 'Play intro video' %}"></button>
+			</div>
+		</section>
+
+		<section class="about-slider-section" aria-label="{% trans 'AIDWEB overview slider' %}">
+			<div class="about-slider" data-slider>
+				<h2 class="sr-only">{% trans "AIDWEB overview" %}</h2>
+				<div class="about-slider__frame">
+					<div class="about-slider__slide is-active">
+						<img class="about-slider__image" src="{% get_static_prefix %}images/{{ LANG }}/about/aıdweb.png.jpeg" alt="{% trans 'AIDWEB is a platform designed to help individuals, creators, and businesses discover the best AI tools available today. With the rapid growth of artificial intelligence, finding the right tools for your needs can be overwhelming. AIDWEB simplifies that process by organizing powerful AI solutions into clear and accessible categories.' %}">
+					</div>
+					<div class="about-slider__slide">
+						<img class="about-slider__image" src="{% get_static_prefix %}images/{{ LANG }}/about/2.resim.png.jpeg" alt="{% trans 'We carefully select and present AI tools based on their usefulness, innovation, and ease of use. Each category is structured to help you quickly find what you need without wasting time searching across multiple platforms. AIDWEB is built for everyone, from beginners exploring AI for the first time to professionals looking to enhance their workflow with advanced tools.' %}">
+					</div>
+					<div class="about-slider__slide">
+						<img class="about-slider__image" src="{% get_static_prefix %}images/{{ LANG }}/about/our_goal.png.jpeg" alt="{% trans 'Our goal is to make AI easy to understand and practical to use. Whether you are looking for tools to design websites, generate content, create visuals, or improve productivity, AIDWEB brings everything together in one place.' %}">
+					</div>
+				</div>
+				<div class="carousel-controls" role="toolbar" aria-label="{% trans 'About slider controls' %}">
+					<div class="carousel-counter" aria-hidden="true"><span class="current">01</span> - <span class="total">03</span></div>
+					<button class="arrow arrow-left" type="button" aria-label="{% trans 'Previous slide' %}">‹</button>
+					<button class="arrow arrow-right" type="button" aria-label="{% trans 'Next slide' %}">›</button>
+					<div class="carousel-dots" role="tablist" aria-label="{% trans 'Carousel pages' %}">
+						<button class="dot active" type="button" data-index="0" aria-label="{% trans 'Go to slide 1' %}"></button>
+						<button class="dot" type="button" data-index="1" aria-label="{% trans 'Go to slide 2' %}"></button>
+						<button class="dot" type="button" data-index="2" aria-label="{% trans 'Go to slide 3' %}"></button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="find-band" aria-labelledby="find-band-title">
+			<div class="find-band__panel">
+				<img class="find-band__bg" src="{% get_static_prefix %}images/{{ LANG }}/about/rectangle.png.jpeg" alt="" aria-hidden="true">
+				<div class="find-band__content">
+					<h3 class="find-band__title" id="find-band-title">{% trans "What you will find on AIDWEB" %}</h3>
+					<ul class="find-band__list">
+						<li>{% trans "Curated AI tools across multiple categories." %}</li>
+						<li>{% trans "Clear descriptions and use cases." %}</li>
+						<li>{% trans "Easy navigation to the right tool fast." %}</li>
+						<li>{% trans "Resources to help you build, design, and create with AI." %}</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="why" aria-labelledby="why-title">
+			<h2 class="why__title" id="why-title">{% trans "Why AIDWEB" %}</h2>
+			<p class="why__text">{% trans "Because AI should work for you, not confuse you. AIDWEB helps you discover the right tools so you can focus on creating, building, and growing." %}</p>
+		</section>
+
+		<section class="brand-slab" aria-hidden="true">
+			<h2 class="brand-slab__text">AIDWEB</h2>
+		</section>
+
+		<footer class="footer" id="contact">
+			<div class="footer__inner">
+				<div class="footer__col">
+					<div class="footer__logo">AIDWEB</div>
+				</div>
+
+				<div class="footer__col">
+					<div class="footer__heading">{% trans "Navigate" %}</div>
+					<div class="footer__list">
+						<a href="index.html">{% trans "Home" %}</a>
+						<a href="design.html">{% trans "Categories" %}</a>
+						<a href="about.html">{% trans "About" %}</a>
+						<a href="#contact">{% trans "Contact" %}</a>
+					</div>
+				</div>
+
+				<div class="footer__col">
+					<div class="footer__heading">{% trans "Categories" %}</div>
+					<div class="footer__list">
+						<a href="design.html">{% trans "Design" %}</a>
+						<a href="content.html">{% trans "Content" %}</a>
+						<a href="visual.html">{% trans "Visual" %}</a>
+						<a href="code.html">{% trans "Code" %}</a>
+						<a href="automation.html">{% trans "Automation" %}</a>
+						<a href="marketing.html">{% trans "Marketing" %}</a>
+					</div>
+				</div>
+
+				<div class="footer__col footer__contact">
+					<div class="footer__heading">{% trans "Contact" %}</div>
+					<div class="footer__list">
+						<p>De Wijnpers</p>
+						<p>Karşıyaka Zeki Şairoğlu</p>
+						<p>VET Anatolian High School</p>
+					</div>
+				</div>
+			</div>
+			<div class="footer__bottom">
+				<div class="footer__legal">© <span id="year"></span> AIDWEB. {% trans "All rights reserved." %}</div>
+				<div class="footer__certs">
+					<img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_logo.png.jpeg" alt="Erasmus logo">
+					<img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_okul_2_logo.png.jpeg" alt="Partner logo">
+					<img src="{% get_static_prefix %}images/{{ LANG }}/zks_logo.png.jpeg" alt="Partner logo">
+				</div>
+			</div>
+		</footer>
+	</main>
+
+	<script>
+		const yearEl = document.getElementById('year');
+		if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+		const slider = document.querySelector('[data-slider]');
+		if (slider) {
+			const slides = Array.from(slider.querySelectorAll('.about-slider__slide'));
+			const prevBtn = slider.querySelector('.arrow-left');
+			const nextBtn = slider.querySelector('.arrow-right');
+			const dots = Array.from(slider.querySelectorAll('.dot'));
+			const currentEl = slider.querySelector('.current');
+			const totalEl = slider.querySelector('.total');
+			let index = 0;
+
+			if (totalEl) {
+				totalEl.textContent = String(slides.length).padStart(2, '0');
+			}
+
+			const showSlide = (nextIndex) => {
+				index = (nextIndex + slides.length) % slides.length;
+				slides.forEach((slide, i) => {
+					slide.classList.toggle('is-active', i === index);
+				});
+				dots.forEach((dot, i) => {
+					dot.classList.toggle('active', i === index);
+				});
+				if (currentEl) {
+					currentEl.textContent = String(index + 1).padStart(2, '0');
+				}
+			};
+
+			if (prevBtn) {
+				prevBtn.addEventListener('click', () => showSlide(index - 1));
+			}
+			if (nextBtn) {
+				nextBtn.addEventListener('click', () => showSlide(index + 1));
+			}
+			dots.forEach((dot) => {
+				dot.addEventListener('click', (event) => {
+					const idx = Number(event.currentTarget.dataset.index);
+					if (!Number.isNaN(idx)) {
+						showSlide(idx);
+					}
+				});
+			});
+
+			showSlide(0);
+		}
+	</script>
+
+  <script>
+    /* Kategori dropdown */
+    (function () {
+      var toggle = document.querySelector('.nav__dropdown-toggle');
+      var menu   = toggle && document.querySelector('.nav__dropdown-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open', !open);
+      });
+      document.addEventListener('click', function (e) {
+        if (!toggle.closest('.nav__dropdown').contains(e.target)) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

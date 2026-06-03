@@ -1,0 +1,817 @@
+{% load static i18n %}
+{% get_current_language as LANG %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Tools - AIDWEB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --u: calc(100vw / 1728);
+      --red: #ff1b08;
+      --paper: #F5F5F5;
+      --soft-paper: #F5F5F5;
+      --ink: #000;
+      --display: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      --normal: Arial, Helvetica, sans-serif;
+      --bebas: "Bebas Neue", Arial, Helvetica, sans-serif;
+      --nav-font: "Arimo", Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+    }
+
+    body {
+      margin: 0;
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background: #F5F5F5;
+      color: var(--ink);
+      font-family: var(--normal);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: 100vw;
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: calc(64 * var(--u));
+      padding: 0 calc(96 * var(--u));
+      background: var(--soft-paper);
+      color: var(--red);
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .brand {
+      font-size: calc(32 * var(--u));
+      line-height: 1;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 4.8vw, 84px);
+      color: var(--ink);
+      font-family: var(--nav-font);
+      font-size: clamp(10px, 1.05vw, 20px);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .hero {
+      position: relative;
+      height: calc(716 * var(--u));
+      overflow: hidden;
+    }
+
+    .hero__shape {
+      position: absolute;
+      right: calc(0 * var(--u));
+      top: 0;
+      width: calc(780 * var(--u));
+      height: auto;
+      z-index: 1;
+    }
+
+    .hero__title-wrap {
+      position: absolute;
+      left: 18%;
+      top: calc(320 * var(--u));
+      width: calc(1020 * var(--u));
+      transform: translateX(-50%);
+      z-index: 2;
+      text-align: center;
+      color: var(--red);
+      animation: fadeUp 650ms ease-out both;
+    }
+
+    .hero__title {
+      margin: 0;
+      font-family: var(--nav-font);
+      font-size: calc(130 * var(--u));
+      line-height: 0.9;
+      text-transform: uppercase;
+    }
+
+    .hero__copy {
+      margin: calc(14 * var(--u)) auto 0;
+      width: calc(930 * var(--u));
+      font-size: calc(24 * var(--u));
+      line-height: 1.15;
+    }
+
+    .small-exp {
+      position: relative;
+      margin-top: calc(120 * var(--u));
+      height: calc(1000 * var(--u));
+      overflow: hidden;
+      margin-bottom: calc(36 * var(--u));
+      left: 0;
+      top: 0;
+    }
+
+    .small-exp__shape {
+      position: absolute;
+      left: calc(0 * var(--u));
+      top: calc(480 * var(--u));
+      width: calc(890 * var(--u));
+      height: auto;
+      z-index: 1;
+    }
+
+    .small-exp__title {
+      position: absolute;
+      left: calc(0 * var(--u));
+      top: calc(-16 * var(--u));
+      margin-bottom: 550px;
+      color: var(--red);
+      font-family: var(--bebas);
+      font-size: calc(176 * var(--u));
+      line-height: 0.82;
+      text-transform: uppercase;
+      z-index: 2;
+      animation: fadeUp 760ms 90ms ease-out both;
+
+    }
+
+    .small-exp__copy {
+      position: absolute;
+      left: calc(126 * var(--u));
+      top: calc(520 * var(--u));
+      width: calc(620 * var(--u));
+      margin: 0;
+      color: var(--red);
+      font-size: calc(42 * var(--u));
+      line-height: 1;
+      z-index: 2;
+      animation: fadeUp 760ms 180ms ease-out both;
+    }
+
+.apps-section {
+  min-height: 96vh;
+  background: #F5F5F5;
+  position: relative;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.app-card {
+  background: #F5F5F5;
+  display: flex;
+  overflow: hidden;
+  width: 70vw;
+  height: 70vh;
+  min-height: 250px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.app-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 0.4s ease;
+}
+
+.app-card .hover-img {
+  opacity: 0;
+}
+
+.app-card:hover .hover-img {
+  opacity: 1;
+}
+
+.app-card:hover .default-img {
+  opacity: 0;
+}
+
+    .tool-label {
+      position: absolute;
+      left: calc(24 * var(--u));
+      bottom: calc(18 * var(--u));
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      max-width: calc(100% - 48 * var(--u));
+      min-height: calc(42 * var(--u));
+      padding: 0 calc(14 * var(--u));
+      background: rgba(245, 245, 245, 0.92);
+      color: var(--ink);
+      font-family: var(--nav-font);
+      font-size: calc(22 * var(--u));
+      font-weight: 700;
+      line-height: 1;
+      text-transform: uppercase;
+      white-space: normal;
+    }
+
+    .app-adobefirefly {
+      align-self: flex-start;
+      margin-left: calc(120 * var(--u));
+    }
+
+    .app-figma {
+      align-self: flex-end;
+      margin-right: calc(120 * var(--u));
+    }
+
+    .app-uizard {
+      align-self: flex-start;
+      margin-left: calc(120 * var(--u));
+    }
+
+    .app-galileo {
+      align-self: flex-end;
+      margin-right: calc(120 * var(--u));
+    }
+
+    .info-images {
+      position: relative;
+      height: calc(800 * var(--u));
+      margin-top: calc(120 * var(--u));
+      padding-bottom: calc(80 * var(--u));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #F5F5F5;
+    }
+
+    .carousel-container {
+      position: relative;
+      width: calc(1200 * var(--u));
+      height: calc(600 * var(--u));
+      overflow: hidden;
+    }
+
+    .carousel-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: opacity 0.5s ease, transform 0.5s ease;
+      opacity: 0;
+      transform: translateX(calc(100 * var(--u)));
+    }
+
+    .carousel-img.active {
+      opacity: 1;
+      transform: translateX(0);
+      z-index: 10;
+    }
+
+    .carousel-controls {
+      position: relative;
+      width: calc(1200 * var(--u));
+      margin-top: calc(16 * var(--u));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(24 * var(--u));
+    }
+
+    .carousel-counter {
+      color: var(--red);
+      font-weight: 900;
+      font-size: calc(18 * var(--u));
+      letter-spacing: 0;
+    }
+
+    .arrow {
+      background: none;
+      border: 2px solid var(--red);
+      color: var(--red);
+      width: calc(56 * var(--u));
+      height: calc(56 * var(--u));
+      border-radius: calc(8 * var(--u));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: calc(28 * var(--u));
+    }
+
+    .arrow:active { transform: scale(0.98); }
+
+    .carousel-dots {
+      display: flex;
+      gap: calc(8 * var(--u));
+      align-items: center;
+      margin-left: calc(8 * var(--u));
+    }
+
+    .dot {
+      width: calc(12 * var(--u));
+      height: calc(12 * var(--u));
+      border-radius: 50%;
+      background: rgba(0,0,0,0.12);
+      border: none;
+      cursor: pointer;
+    }
+
+    .dot.active { background: var(--red); }
+
+    .impact__inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: calc(24 * var(--u));
+      padding: calc(60 * var(--u)) 0;
+    }
+
+    .impact-img {
+      max-width: calc(900 * var(--u));
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .impact-title {
+      color: var(--red);
+      font-family: var(--bebas);
+      font-size: calc(140 * var(--u));
+      line-height: 0.8;
+      text-align: center;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .footer {
+      position: relative;
+      background: var(--paper);
+      overflow: hidden;
+      color: #111;
+      margin-top: calc(120 * var(--u));
+    }
+
+    .footer__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: clamp(18px, 4vw, 48px);
+      padding: calc(60 * var(--u)) calc(120 * var(--u));
+      align-items: start;
+    }
+
+    .footer__logo {
+      color: var(--red);
+      font-family: var(--bebas);
+      font-size: calc(26 * var(--u));
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .footer__heading {
+      color: var(--red);
+      font-weight: 400;
+      font-size: calc(18 * var(--u));
+      margin-bottom: calc(8 * var(--u));
+      text-transform: uppercase;
+    }
+
+    .footer__list a {
+      display: block;
+      color: #555;
+      text-decoration: none;
+      margin: calc(6 * var(--u)) 0;
+      font-size: calc(15 * var(--u));
+      font-weight: 400;
+    }
+
+    .footer__contact p {
+      margin: calc(6 * var(--u)) 0;
+      color: #555;
+      font-size: calc(14 * var(--u));
+      font-weight: 400;
+    }
+
+    .footer__bottom {
+      border-top: 1px solid #e9e9e9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: calc(18 * var(--u)) calc(120 * var(--u));
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer__legal {
+      color: #666;
+      font-size: calc(13 * var(--u));
+    }
+
+    .footer__certs {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer__certs img {
+      height: calc(32 * var(--u));
+      display: block;
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(calc(24 * var(--u)));
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 900px) {
+      :root {
+        --u: calc(100vw / 393);
+      }
+
+      .site-header {
+        height: calc(45 * var(--u));
+        padding: 0 calc(16 * var(--u));
+      }
+
+      .brand {
+        font-size: calc(20 * var(--u));
+      }
+
+      .nav {
+        gap: clamp(8px, 2.1vw, 16px);
+        font-size: clamp(8px, 2.25vw, 11px);
+      }
+
+      .hero {
+        height: calc(190 * var(--u));
+      }
+
+      .hero__shape {
+        left: calc(-20 * var(--u));
+        width: calc(210 * var(--u));
+      }
+
+      .hero__title-wrap {
+        top: calc(78 * var(--u));
+        width: calc(330 * var(--u));
+      }
+
+      .hero__title {
+        font-size: calc(53 * var(--u));
+      }
+
+      .hero__copy {
+        width: calc(292 * var(--u));
+        margin-top: calc(4 * var(--u));
+        font-size: calc(10 * var(--u));
+      }
+
+      .small-exp {
+        height: calc(380 * var(--u));
+        margin-bottom: calc(44 * var(--u));
+      }
+
+      .small-exp__shape {
+        right: calc(-70 * var(--u));
+        top: calc(172 * var(--u));
+        width: calc(280 * var(--u));
+      }
+
+      .small-exp__title {
+        left: calc(34 * var(--u));
+        top: calc(20 * var(--u));
+        font-size: calc(67 * var(--u));
+      }
+
+      .small-exp__copy {
+        left: calc(30 * var(--u));
+        top: calc(162 * var(--u));
+        width: calc(194 * var(--u));
+        font-size: calc(14 * var(--u));
+      }
+
+      .apps-section {
+        min-height: calc(1320 * var(--u));
+        gap: calc(58 * var(--u));
+        padding-top: calc(18 * var(--u));
+        padding-bottom: calc(40 * var(--u));
+      }
+
+      .app-card {
+        width: calc(150 * var(--u));
+        height: calc(150 * var(--u));
+      }
+
+      .app-adobefirefly,
+      .app-uizard {
+        margin-left: calc(10 * var(--u));
+      }
+
+      .app-figma,
+      .app-galileo {
+        margin-right: calc(10 * var(--u));
+      }
+
+      .info-images {
+        height: calc(300 * var(--u));
+        margin-top: calc(48 * var(--u));
+      }
+
+      .carousel-container {
+        width: calc(260 * var(--u));
+        height: calc(200 * var(--u));
+      }
+
+      .carousel-toggle {
+        width: calc(50 * var(--u));
+        height: calc(50 * var(--u));
+        font-size: calc(24 * var(--u));
+        bottom: calc(-70 * var(--u));
+      }
+
+      .tool-label {
+        left: calc(8 * var(--u));
+        bottom: calc(8 * var(--u));
+        max-width: calc(100% - 16 * var(--u));
+        min-height: calc(22 * var(--u));
+        padding: 0 calc(7 * var(--u));
+        font-size: calc(8 * var(--u));
+      }
+
+      .footer {
+        margin-top: calc(48 * var(--u));
+      }
+
+      .footer__inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: calc(18 * var(--u));
+        padding: calc(28 * var(--u)) calc(24 * var(--u));
+      }
+
+      .footer__logo {
+        font-size: calc(18 * var(--u));
+      }
+
+      .footer__heading {
+        font-size: calc(10 * var(--u));
+      }
+
+      .footer__list a,
+      .footer__contact p {
+        font-size: calc(9 * var(--u));
+      }
+
+      .footer__bottom {
+        padding: calc(14 * var(--u)) calc(24 * var(--u));
+      }
+
+      .footer__legal {
+        font-size: calc(8 * var(--u));
+      }
+
+      .footer__certs img {
+        height: calc(18 * var(--u));
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="{% static 'responsive.css' %}">
+  <script src="{% static 'site.js' %}" defer></script>
+</head>
+<body class="lang-{{ LANG }}">
+  <main class="page">
+    <header class="site-header">
+      <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="brand">
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">{% trans "Home" %}</a>
+        <a href="about.html">{% trans "About" %}</a>
+        <div class="nav__dropdown">
+          <button class="nav__dropdown-toggle" aria-expanded="false" aria-haspopup="listbox">
+            {% trans "Categories" %} <span class="nav__dropdown-arrow" aria-hidden="true">&#9660;</span>
+          </button>
+          <ul class="nav__dropdown-menu" role="list">
+            <li><a href="design.html">{% trans "Design" %}</a></li>
+            <li><a href="content.html">{% trans "Content" %}</a></li>
+            <li><a href="visual.html">{% trans "Visual" %}</a></li>
+            <li><a href="code.html">{% trans "Code" %}</a></li>
+            <li><a href="automation.html">{% trans "Automation" %}</a></li>
+            <li><a href="marketing.html">{% trans "Marketing" %}</a></li>
+          </ul>
+        </div>
+        <a href="aioner.html">{% trans "Recommender" %}</a>
+        <a href="#contact">{% trans "Contact" %}</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="design-tools-title">
+      <img class="hero__shape" src="{% get_static_prefix %}images/{{ LANG }}/design/Rectangle 79 (1).png" alt="">
+      <div class="hero__title-wrap">
+        <h1 class="hero__title" id="design-tools-title">{% trans "Design Tools" %}</h1>
+        <h3 class="hero__copy">{% trans "Discover the best AI-powered design tools to elevate your creativity and streamline your workflow." %}</h3>
+      </div>
+    </section>
+
+    <section class="small-exp" id="about" aria-labelledby="small-exp-title">
+      <img class="small-exp__shape" src="{% get_static_prefix %}images/{{ LANG }}/design/left_text.png" alt="">
+      <h2 class="small-exp__title" id="small-exp-title">{% blocktrans %}SHORT<br>EXPLANATION{% endblocktrans %}</h2>
+    </section>
+
+    <section class="apps-section" aria-label="Featured design tools">
+      <a href="/tool.html?resimad=adobefirefly&tutorial_link=https://helpx.adobe.com/support/firefly.html" class="app-card app-adobefirefly">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/adobefirefly_1.png" alt="Adobe Firefly logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/adobefirefly_2.png" alt="Adobe Firefly description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=figma&tutorial_link=https://help.figma.com" class="app-card app-figma">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/figma_1.png" alt="Figma logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/figma_2.png" alt="Figma description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=uizard&tutorial_link=https://uizard.io/blog/category/tutorials" class="app-card app-uizard">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/uizard_1.png" alt="Uizard logo" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/uizard_2.png" alt="Uizard description" class="hover-img">
+      </a>
+
+      <a href="/tool.html?resimad=galileo&tutorial_link=https://www.usegalileo.ai/blog" class="app-card app-galileo">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/galıleo_1.png" alt="Galileo AI" class="default-img">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/galıleoai_2.png" alt="Galileo AI" class="hover-img">
+      </a>
+    </section>
+
+    <section class="info-images" aria-label="Design notes" id="design-carousel">
+      <div class="carousel-container">
+        <img class="carousel-img active" src="{% get_static_prefix %}images/{{ LANG }}/design/watch_out.png" alt="Watch out">
+        <img class="carousel-img" src="{% get_static_prefix %}images/{{ LANG }}/design/keep_ın_mınd.png" alt="Keep in mind">
+      </div>
+
+      <div class="carousel-controls" role="toolbar" aria-label="Carousel controls">
+        <div class="carousel-counter" aria-hidden="true"><span class="current">01</span> - <span class="total">02</span></div>
+        <button class="arrow arrow-left" type="button" aria-label="Previous slide">‹</button>
+        <button class="arrow arrow-right" type="button" aria-label="Next slide">›</button>
+        <div class="carousel-dots" role="tablist" aria-label="Carousel pages">
+          <button class="dot active" type="button" data-index="0" aria-label="Go to slide 1"></button>
+          <button class="dot" type="button" data-index="1" aria-label="Go to slide 2"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact" aria-label="Interface with impact">
+      <div class="impact__inner">
+        <img src="{% get_static_prefix %}images/{{ LANG }}/design/pexels-plans-1867745_1920 1.png" alt="Interface With Impact" class="impact-img">
+        <h2 class="impact-title">{% blocktrans %}INTERFACE<br>WITH IMPACT{% endblocktrans %}</h2>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <div class="footer__logo">LOGO</div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__heading">{% trans "Navigate" %}</div>
+          <div class="footer__list">
+            <a href="index.html">{% trans "Home" %}</a>
+            <a href="design.html">{% trans "Categories" %}</a>
+            <a href="about.html">{% trans "About" %}</a>
+            <a href="#contact">{% trans "Contact" %}</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <div class="footer__heading">{% trans "Categories" %}</div>
+          <div class="footer__list">
+            <a href="design.html">{% trans "Design" %}</a>
+            <a href="content.html">{% trans "Content" %}</a>
+            <a href="visual.html">{% trans "Visual" %}</a>
+            <a href="code.html">{% trans "Code" %}</a>
+            <a href="automation.html">{% trans "Automation" %}</a>
+            <a href="marketing.html">{% trans "Marketing" %}</a>
+          </div>
+        </div>
+
+        <div class="footer__col footer__contact">
+          <div class="footer__heading">{% trans "Contact" %}</div>
+          <div class="footer__list">
+            <p>De Wijnpers</p>
+            <p>Karşıyaka Zeki Şairoğlu</p>
+            <p>VET Anatolian High School</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">© <span id="year"></span> Aidweb. {% trans "All rights reserved." %}</div>
+        <div class="footer__certs">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_logo.png" alt="Erasmus logo">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/erasmus_okul_2_logo.png" alt="Partner logo">
+          <img src="{% get_static_prefix %}images/{{ LANG }}/zks_logo.png" alt="Partner logo">
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const carousel = document.getElementById('design-carousel');
+    const images = carousel.querySelectorAll('.carousel-img');
+    const btnLeft = carousel.querySelector('.arrow-left');
+    const btnRight = carousel.querySelector('.arrow-right');
+    const dots = carousel.querySelectorAll('.dot');
+    const currentEl = carousel.querySelector('.current');
+    const totalEl = carousel.querySelector('.total');
+    let current = 0;
+
+    totalEl.textContent = String(images.length).padStart(2, '0');
+
+    function showSlide(index) {
+      images.forEach((img, i) => img.classList.toggle('active', i === index));
+      dots.forEach((d, i) => d.classList.toggle('active', i === index));
+      currentEl.textContent = String(index + 1).padStart(2, '0');
+      current = index;
+    }
+
+    btnLeft.addEventListener('click', () => {
+      showSlide((current - 1 + images.length) % images.length);
+    });
+
+    btnRight.addEventListener('click', () => {
+      showSlide((current + 1) % images.length);
+    });
+
+    dots.forEach(dot => {
+      dot.addEventListener('click', (e) => {
+        const idx = Number(e.currentTarget.dataset.index);
+        showSlide(idx);
+      });
+    });
+
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* Kategori dropdown */
+    (function () {
+      var toggle = document.querySelector('.nav__dropdown-toggle');
+      var menu   = toggle && document.querySelector('.nav__dropdown-menu');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open', !open);
+      });
+      document.addEventListener('click', function (e) {
+        if (!toggle.closest('.nav__dropdown').contains(e.target)) {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
