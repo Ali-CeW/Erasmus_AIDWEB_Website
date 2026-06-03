@@ -1,8 +1,7 @@
-from vercel_wsgi import VercelWsgiApp
-from config.wsgi import application
+import os
 
-app = VercelWsgiApp(application)
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings')
 
+from django.core.wsgi import get_wsgi_application
 
-def handler(request, response):
-    return app(request, response)
+app = get_wsgi_application()

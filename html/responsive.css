@@ -308,6 +308,22 @@ body.lang-tr .small-exp__title {
   font-size: clamp(72px, 10vw, 176px);
   letter-spacing: 0;
 }
+body.lang-en .small-exp__title {
+  position: relative;
+  left: auto;
+  top: -100px;
+  z-index: 1;
+  font-size: clamp(72px, 10vw, 176px);
+  letter-spacing: 0;
+}
+body.lang-nl .small-exp__title {
+  position: relative;
+  left: auto;
+  top: -100px;
+  z-index: 1;
+  font-size: clamp(72px, 10vw, 176px);
+  letter-spacing: 0;
+}
 .small-exp__title {
   position: relative;
   left: auto;
