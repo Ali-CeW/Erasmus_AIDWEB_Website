@@ -7,16 +7,26 @@
       "config": {
         "maxLambdaSize": "15mb",
         "includeFiles": [
-          "html/**",
+          "html/*.html",
+          "html/*.css",
+          "html/*.js",
           "config/**",
           "pages/**",
           "locale/**",
           "manage.py"
         ]
       }
+    },
+    {
+      "src": "staticfiles/**",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
+    {
+      "src": "/static/(.*)",
+      "dest": "/staticfiles/$1"
+    },
     {
       "src": "/(.*)",
       "dest": "/api/index.py"
