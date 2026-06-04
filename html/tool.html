@@ -339,11 +339,25 @@
                   {% trans "TUTORIAL" %}
                 {% endif %}
               </div>
+            {% elif tag == "TOOL" %}
+              <div class="tool__tag" id="tool-tag">
+                {% if tool.tool_link %}
+                  <a href="{{ tool.tool_link }}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">{% trans "TOOL" %}</a>
+                {% else %}
+                  {% trans "TOOL" %}
+                {% endif %}
+              </div>
             {% else %}
               <div class="tool__tag">{{ tag }}</div>
             {% endif %}
           {% empty %}
-            <div class="tool__tag">{% trans "TOOL" %}</div>
+            <div class="tool__tag" id="tool-tag">
+              {% if tool.tool_link %}
+                <a href="{{ tool.tool_link }}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">{% trans "TOOL" %}</a>
+              {% else %}
+                {% trans "TOOL" %}
+              {% endif %}
+            </div>
             <div class="tool__tag" id="tutorial-tag">{% trans "TUTORIAL" %}</div>
           {% endfor %}
         </div>
@@ -426,6 +440,7 @@
       const params = new URLSearchParams(window.location.search);
       const resimad = params.get("resimad");
       const tutorialLink = params.get("tutorial_link");
+      const toolLink = params.get("tool_link");
 
       if (resimad) {
         const titleEl = document.querySelector(".tool__title");
@@ -436,6 +451,22 @@
         if (imgEl) {
           imgEl.src = "/static/images/genel/" + resimad + ".png";
           imgEl.alt = resimad + " logo";
+        }
+      }
+
+      if (toolLink) {
+        const toolTag = document.getElementById("tool-tag");
+        if (toolTag) {
+          const originalText = toolTag.textContent.trim();
+          toolTag.innerHTML = `<a href="${toolLink}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">${originalText}</a>`;
+        } else {
+          document.querySelectorAll(".tool__tag").forEach(tag => {
+            const t = tag.textContent.trim().toUpperCase();
+            if (t === "TOOL" || t === "ARAÇ" || t === "GEREEDSCHAP") {
+              const originalText = tag.textContent.trim();
+              tag.innerHTML = `<a href="${toolLink}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">${originalText}</a>`;
+            }
+          });
         }
       }
 

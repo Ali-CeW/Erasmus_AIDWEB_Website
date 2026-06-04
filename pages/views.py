@@ -19,6 +19,7 @@ TOOLS = {
             'yönetimi ve birden fazla cihazda görsel oluşturma imkânı sunar.'
         ),
         'tutorial_link': 'https://help.figma.com',
+        'tool_link': 'https://www.figma.com',
     },
     'adobefirefly': {
         'name': 'ADOBE FIREFLY',
@@ -36,6 +37,7 @@ TOOLS = {
             'metin efektleri ve tasarım varyasyonları oluşturur.'
         ),
         'tutorial_link': 'https://helpx.adobe.com/support/firefly.html',
+        'tool_link': 'https://www.adobe.com/products/firefly.html',
     },
     'uizard': {
         'name': 'UIZARD',
@@ -52,6 +54,7 @@ TOOLS = {
             'UI tasarım aracıdır.'
         ),
         'tutorial_link': 'https://uizard.io/blog/category/tutorials',
+        'tool_link': 'https://uizard.io',
     },
     'galileo': {
         'name': 'GALILEO AI',
@@ -68,6 +71,7 @@ TOOLS = {
             'hızlı iterasyon yapmasını sağlar.'
         ),
         'tutorial_link': 'https://www.usegalileo.ai/blog',
+        'tool_link': 'https://www.usegalileo.ai',
     },
 
     # ── Content ─────────────────────────────────────────────────────────────
@@ -87,6 +91,7 @@ TOOLS = {
             'e-postaları özetler, sunumlar hazırlar ve tekrarlayan görevleri otomatikleştirir.'
         ),
         'tutorial_link': 'https://learn.microsoft.com/copilot/',
+        'tool_link': 'https://copilot.microsoft.com',
     },
     'jasper': {
         'name': 'JASPER AI',
@@ -104,6 +109,7 @@ TOOLS = {
             'açıklamaları oluşturur.'
         ),
         'tutorial_link': 'https://jasper.ai/academy',
+        'tool_link': 'https://www.jasper.ai',
     },
     'copyai': {
         'name': 'COPY.AI',
@@ -121,6 +127,7 @@ TOOLS = {
             'blog makaleleri dahil pazarlama metinlerinin oluşturulmasını otomatikleştirir.'
         ),
         'tutorial_link': 'https://support.copy.ai',
+        'tool_link': 'https://www.copy.ai',
     },
     'writesonic': {
         'name': 'WRITESONIC',
@@ -138,6 +145,7 @@ TOOLS = {
             'Yerleşik gerçek denetimi ve marka sesi özelleştirmesi sunar.'
         ),
         'tutorial_link': 'https://docs.writesonic.com',
+        'tool_link': 'https://writesonic.com',
     },
 
     # ── Visual ───────────────────────────────────────────────────────────────
@@ -157,6 +165,7 @@ TOOLS = {
             'boyama işlemlerini ve varyasyonlarını destekler.'
         ),
         'tutorial_link': 'https://help.openai.com/en/collections/3661119-dall-e',
+        'tool_link': 'https://openai.com/dall-e',
     },
     'midjourney': {
         'name': 'MIDJOURNEY',
@@ -174,6 +183,7 @@ TOOLS = {
             'Discord botu veya web arayüzü aracılığıyla erişilebilir.'
         ),
         'tutorial_link': 'https://docs.midjourney.com',
+        'tool_link': 'https://www.midjourney.com',
     },
     'canva': {
         'name': 'CANVA',
@@ -191,6 +201,7 @@ TOOLS = {
             'özellikler sunan çevrimiçi bir grafik tasarım platformudur.'
         ),
         'tutorial_link': 'https://www.canva.com/designschool',
+        'tool_link': 'https://www.canva.com',
     },
     'leonardo': {
         'name': 'LEONARDO AI',
@@ -208,6 +219,7 @@ TOOLS = {
             'gerçek zamanlı tuval düzenleme ve 3D doku oluşturma sunar.'
         ),
         'tutorial_link': 'https://leonardo.ai/learn',
+        'tool_link': 'https://leonardo.ai',
     },
     'napkin': {
         'name': 'NAPKIN AI',
@@ -225,6 +237,7 @@ TOOLS = {
             'anlaşılmasını ve paylaşılmasını kolaylaştırır.'
         ),
         'tutorial_link': 'https://intercom.help/napkin-ai/en/',
+        'tool_link': 'https://www.napkin.ai',
     },
 
     # ── Code ─────────────────────────────────────────────────────────────────
@@ -244,6 +257,7 @@ TOOLS = {
             'Milyarlarca satır açık kaynak kodu üzerinde eğitilmiştir.'
         ),
         'tutorial_link': 'https://docs.github.com/copilot',
+        'tool_link': 'https://github.com/features/copilot',
     },
     'replitai': {
         'name': 'REPLIT GHOSTWRITER',
@@ -261,6 +275,7 @@ TOOLS = {
             'tamamlama, açıklama, dönüştürme ve hata ayıklama sunar.'
         ),
         'tutorial_link': 'https://docs.replit.com/replit-ai',
+        'tool_link': 'https://replit.com',
     },
     'cursor': {
         'name': 'CURSOR',
@@ -278,6 +293,7 @@ TOOLS = {
             'anlamak ve değiştirmek için kod tabanı genelinde sohbet imkânı sunar.'
         ),
         'tutorial_link': 'https://docs.cursor.com',
+        'tool_link': 'https://cursor.com',
     },
     'codeium': {
         'name': 'CODEIUM',
@@ -295,6 +311,7 @@ TOOLS = {
             'araç setidir. Hem bireysel geliştiricilere hem de kurumsal ekiplere yöneliktir.'
         ),
         'tutorial_link': 'https://docs.codeium.com',
+        'tool_link': 'https://codeium.com',
     },
     'tabnine': {
         'name': 'TABNINE',
@@ -312,6 +329,7 @@ TOOLS = {
             'kod tabanınızdan öğrenir.'
         ),
         'tutorial_link': 'https://docs.tabnine.com',
+        'tool_link': 'https://www.tabnine.com',
     },
 
     # ── Automation ───────────────────────────────────────────────────────────
@@ -331,6 +349,7 @@ TOOLS = {
             'Ekiplerin kod yazmadan tekrarlayan görevleri otomatikleştirmesini sağlar.'
         ),
         'tutorial_link': 'https://www.activepieces.com/docs',
+        'tool_link': 'https://www.activepieces.com',
     },
     'pipedream': {
         'name': 'PIPEDREAM',
@@ -348,6 +367,7 @@ TOOLS = {
             'veri işleyen düşük kodlu bir entegrasyon ve otomasyon platformudur.'
         ),
         'tutorial_link': 'https://pipedream.com/docs',
+        'tool_link': 'https://pipedream.com',
     },
     'tines': {
         'name': 'TINES',
@@ -365,6 +385,7 @@ TOOLS = {
             'olan gelişmiş iş akışları oluşturmalarını sağlar.'
         ),
         'tutorial_link': 'https://www.tines.com/library/',
+        'tool_link': 'https://www.tines.com',
     },
     'uipath': {
         'name': 'UIPATH AUTOPILOT',
@@ -382,6 +403,7 @@ TOOLS = {
             'robotik süreç otomasyonu (RPA) platformudur.'
         ),
         'tutorial_link': 'https://docs.uipath.com',
+        'tool_link': 'https://www.uipath.com',
     },
 
     # ── Marketing ────────────────────────────────────────────────────────────
@@ -401,6 +423,7 @@ TOOLS = {
             'pazarlama, satış ve hizmet merkezlerine entegre eder.'
         ),
         'tutorial_link': 'https://academy.hubspot.com',
+        'tool_link': 'https://www.hubspot.com',
     },
     'heygen': {
         'name': 'HEYGEN',
@@ -418,6 +441,7 @@ TOOLS = {
             'platformudur. 40\'tan fazla dili ve özel avatar oluşturmayı destekler.'
         ),
         'tutorial_link': 'https://help.heygen.com',
+        'tool_link': 'https://www.heygen.com',
     },
     'synthesia': {
         'name': 'SYNTHESIA',
@@ -435,6 +459,7 @@ TOOLS = {
             'için kullanılan bir yapay zeka video oluşturma platformudur.'
         ),
         'tutorial_link': 'https://www.synthesia.io/academy',
+        'tool_link': 'https://www.synthesia.io',
     },
     'lemlist': {
         'name': 'LEMLIST',
@@ -452,6 +477,7 @@ TOOLS = {
             'destekli e-posta erişimine sahip bir satış katılım platformudur.'
         ),
         'tutorial_link': 'https://www.lemlist.com/academy',
+        'tool_link': 'https://www.lemlist.com',
     },
 }
 
@@ -465,5 +491,6 @@ def tool_detail(request, tool_slug):
         'description': 'This tool helps you work smarter and faster using artificial intelligence.',
         'description_tr': 'Bu araç, yapay zeka kullanarak daha akıllı ve hızlı çalışmanıza yardımcı olur.',
         'tutorial_link': '',
+        'tool_link': '',
     })
     return render(request, 'tool.html', {'tool': tool})
