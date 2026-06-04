@@ -28,7 +28,11 @@ SECRET_KEY = os.environ.get(
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DJANGO_DEBUG', 'True') == 'True'
 
-ALLOWED_HOSTS = os.environ.get('DJANGO_ALLOWED_HOSTS', '*').split(',')
+ALLOWED_HOSTS = [
+    "aidweb.eu",
+    "www.aidweb.eu",
+    "erasmus2-kbm3.vercel.app",
+]
 
 
 # Application definition
