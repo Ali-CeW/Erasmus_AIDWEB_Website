@@ -238,11 +238,9 @@
         }
 
         .footer__logo {
-            color: var(--red);
-            font-family: var(--bebas);
-            font-size: calc(26 * var(--u));
-            font-weight: 400;
-            text-transform: uppercase;
+            display: block;
+            height: calc(40 * var(--u));
+            width: auto;
         }
 
         .footer__heading {
@@ -311,7 +309,7 @@
             }
 
             .footer__logo {
-                font-size: 18px;
+                height: calc(28 * var(--u));
             }
 
             .footer__heading {
@@ -400,7 +398,7 @@
     <footer class="footer" id="contact">
         <div class="footer__inner">
             <div class="footer__col">
-                <div class="footer__logo">LOGO</div>
+                <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="footer__logo">
             </div>
 
             <div class="footer__col">

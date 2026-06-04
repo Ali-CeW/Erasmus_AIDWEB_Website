@@ -1,4 +1,4 @@
-{% load static %}
+{% load static i18n %}
 {% get_current_language as LANG %}
 <!DOCTYPE html>
 <html lang="en">
@@ -59,8 +59,9 @@
         }
 
         .footer__logo {
-            font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
-            font-size: clamp(18px, 1.5vw, 26px);
+            display: block;
+            height: calc(40 * var(--u));
+            width: auto;
         }
 
         .footer__heading {
@@ -147,7 +148,7 @@
     <footer class="footer" id="contact">
         <div class="footer__inner">
             <div class="footer__col">
-                <div class="footer__logo">LOGO</div>
+                <img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="footer__logo">
             </div>
 
             <div class="footer__col">

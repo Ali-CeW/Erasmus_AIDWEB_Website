@@ -54,6 +54,14 @@
 			background: var(--paper);
 		}
 
+		.page > section + section {
+			margin-top: calc(56 * var(--u));
+		}
+
+		.page > .aid-marquee {
+			margin-top: calc(64 * var(--u));
+		}
+
 		.site-header {
 			position: sticky;
 			top: 0;
@@ -108,35 +116,20 @@
 
 		.about-hero__media {
 			margin-top: calc(32 * var(--u));
-			background: #d9d9d9;
+			background: #000;
 			border-radius: calc(8 * var(--u));
-			height: calc(420 * var(--u));
-			display: grid;
-			place-items: center;
 			position: relative;
 			overflow: hidden;
+			aspect-ratio: 16 / 9;
 		}
 
-		.play-button {
-			width: calc(72 * var(--u));
-			height: calc(72 * var(--u));
-			border-radius: 50%;
-			border: 2px solid var(--red);
-			background: transparent;
-			display: grid;
-			place-items: center;
-			cursor: pointer;
-		}
-
-		.play-button::before {
-			content: "";
+		.about-hero__video {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			border: 0;
 			display: block;
-			width: 0;
-			height: 0;
-			border-top: calc(11 * var(--u)) solid transparent;
-			border-bottom: calc(11 * var(--u)) solid transparent;
-			border-left: calc(18 * var(--u)) solid var(--red);
-			margin-left: calc(4 * var(--u));
 		}
 
 		.about-slider-section {
@@ -286,17 +279,53 @@
 			line-height: 1.25;
 		}
 
-		.brand-slab {
-			padding: calc(12 * var(--u)) calc(96 * var(--u)) calc(60 * var(--u));
+		.aid-marquee {
+			position: relative;
+			width: 100%;
+			color: var(--red);
+			font-family: var(--normal);
+			font-size: calc(520 * var(--u));
+			font-weight: 900;
+			line-height: 0.8;
+			text-transform: uppercase;
+			white-space: nowrap;
+			pointer-events: none;
+			padding: calc(12 * var(--u)) 0;
+			overflow: hidden;
+			z-index: 6;
 		}
 
-		.brand-slab__text {
-			margin: 0;
-			color: var(--red);
-			font-family: var(--bebas);
-			font-size: clamp(84px, 20vw, 260px);
-			line-height: 0.78;
-			text-transform: uppercase;
+		.aid-marquee__track {
+			display: flex;
+			width: max-content;
+			animation: marquee 14s linear infinite;
+			will-change: transform;
+		}
+
+		.aid-marquee span {
+			display: inline-block;
+			flex: 0 0 auto;
+			padding-right: calc(120 * var(--u));
+			transform: translate3d(0,0,0);
+		}
+
+		@keyframes marquee {
+			from {
+				transform: translateX(0);
+			}
+			to {
+				transform: translateX(-50%);
+			}
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			*,
+			*::before,
+			*::after {
+				animation-duration: 1ms !important;
+				animation-iteration-count: 1 !important;
+				scroll-behavior: auto !important;
+			}
 		}
 
 		.footer {
@@ -316,11 +345,9 @@
 		}
 
 				.footer__logo {
-					color: var(--red);
-					font-family: var(--bebas);
-					font-size: calc(26 * var(--u));
-					font-weight: 400;
-					text-transform: uppercase;
+					display: block;
+					height: calc(40 * var(--u));
+					width: auto;
 				}
 
 				.footer__heading {
@@ -411,16 +438,29 @@
 				font-size: calc(64 * var(--u));
 			}
 
-			.about-hero__media {
-				height: calc(180 * var(--u));
-			}
-
 			.about-slider-section,
 			.find-band,
-			.why,
-			.brand-slab {
+			.why {
 				padding-left: calc(16 * var(--u));
 				padding-right: calc(16 * var(--u));
+			}
+
+			.page > section + section {
+				margin-top: calc(32 * var(--u));
+			}
+
+			.page > .aid-marquee {
+				margin-top: calc(36 * var(--u));
+			}
+
+			.aid-marquee {
+				font-size: calc(220 * var(--u));
+				opacity: 0.12;
+				padding: calc(8 * var(--u)) 0;
+			}
+
+			.aid-marquee__track {
+				animation-duration: 9s;
 			}
 
 			.about-slider {
@@ -493,7 +533,13 @@
 		<section class="about-hero" id="about" aria-labelledby="about-title">
 			<h1 class="about-hero__title" id="about-title">{% trans "About AIDWEB" %}</h1>
 			<div class="about-hero__media" aria-label="{% trans 'AIDWEB intro video' %}">
-				<button class="play-button" type="button" aria-label="{% trans 'Play intro video' %}"></button>
+				<iframe class="about-hero__video"
+					src="https://www.youtube.com/embed/gO60Sr9X-nM"
+					title="{% trans 'AIDWEB intro video' %}"
+					loading="lazy"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					referrerpolicy="strict-origin-when-cross-origin"
+					allowfullscreen></iframe>
 			</div>
 		</section>
 
@@ -544,14 +590,23 @@
 			<p class="why__text">{% trans "Because AI should work for you, not confuse you. AIDWEB helps you discover the right tools so you can focus on creating, building, and growing." %}</p>
 		</section>
 
-		<section class="brand-slab" aria-hidden="true">
-			<h2 class="brand-slab__text">AIDWEB</h2>
-		</section>
+		<div class="aid-marquee" aria-hidden="true">
+			<div class="aid-marquee__track">
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+				<span>AIDWEB</span>
+			</div>
+		</div>
 
 		<footer class="footer" id="contact">
 			<div class="footer__inner">
 				<div class="footer__col">
-					<div class="footer__logo">AIDWEB</div>
+					<img src="{% get_static_prefix %}images/{{ LANG }}/aidweb logo 1.svg" alt="AIDWEB logo" class="footer__logo">
 				</div>
 
 				<div class="footer__col">
