@@ -32,7 +32,8 @@ ALLOWED_HOSTS = [
     "aidweb.eu",
     "www.aidweb.eu",
     "erasmus2-kbm3.vercel.app",
-    "https://erasmus-aidweb-website.vercel.app/",
+    "erasmus-aidweb-website.vercel.app",
+    "erasmus-aidweb-website-bv6fucvs1-acy-tech.vercel.app",
 ]
 
 
